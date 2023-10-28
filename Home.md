@@ -17,6 +17,10 @@
 
 - [Software Design Description (SDD)](link_to_SDD)
 
+# Team WorkPlan:
+
+You can download WorkPlan PDF in here: [Download WorkPlan PDF Folder](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/raw/main/TeamWorkPlan.pdf)
+
 
 
 
