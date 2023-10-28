@@ -1,7 +1,7 @@
-Welcome to the ceng-407-408-2023-2024-Blast-Strike wiki!
+<p align="center"><span style="color:red; font-size:90px;">Blast Strike</span></p>
 
 
-# This Wiki Page Includes:
+# Important Documents:
 
 - [CENG 407 Project Work Plan](https://1drv.ms/b/s!AvCansxUAsGAlHv98Yld9cxuoszW?e=gahjxg)
 
@@ -16,4 +16,7 @@ Welcome to the ceng-407-408-2023-2024-Blast-Strike wiki!
 - [Project Web Page](link_to_project_webpage)
 
 - [Software Design Description (SDD)](link_to_SDD)
+
+
+
 
