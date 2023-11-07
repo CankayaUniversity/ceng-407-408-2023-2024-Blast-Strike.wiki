@@ -55,6 +55,8 @@ These are the minimum features, purchasing skins for the weapon model on the scr
 
 - [Software Design Description (SDD)](link_to_SDD)
 
+<br>
+
 # Team WorkPlan:
 
 <br>
