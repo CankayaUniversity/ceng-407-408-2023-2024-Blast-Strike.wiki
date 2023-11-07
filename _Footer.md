@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fceng.cankaya.edu.tr%2F&psig=AOvVaw2T0cZ3il_IHFn_Jo9Qigz6&ust=1699464081119000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCID2kJqzsoIDFQAAAAAdAAAAABAE)
+Blast Strike Team @ 2023
