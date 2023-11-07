@@ -1,1 +1,1 @@
-<h2 align="center"> Blast Strike Team @ 2023 </h2>
+<p align="center"> Blast Strike Team @ 2023 </p>
