@@ -1,10 +1,14 @@
 <p align="center"> Welcome to the ceng-407-408-2023-2024-Blast-Strike wiki page!</p>
 
-<p align="center"><span style="background-color:red ; font-size:350px;">Blast Strike</span></p>
+<p align="center"><span >Blast Strike</span></p>
 
 <p align="center"> Our Dear Advisor : Dr.Serdar Arslan<p>
+<ul>
+  <li> Seyit Koyuncu </li>
+<li> Seyit Koyuncu </li>
+</ul>
 
-# Important Documents:
+# Documents About Project:
 
 - [CENG 407 Project Work Plan](https://1drv.ms/b/s!AvCansxUAsGAlHv98Yld9cxuoszW?e=gahjxg)
 
