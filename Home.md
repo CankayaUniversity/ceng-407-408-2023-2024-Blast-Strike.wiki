@@ -55,7 +55,11 @@ These are the minimum features, purchasing skins for the weapon model on the scr
 
 - [Software Design Description (SDD)](link_to_SDD)
 
-# Team WorkPlan:
+<br>
+
+<h2> Team WorkPlan:</h2>
+
+<br>
 
 You can download WorkPlan PDF in here: [Download WorkPlan PDF File](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/raw/main/TeamWorkPlan.pdf)
 
