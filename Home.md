@@ -36,7 +36,7 @@ These are the minimum features, purchasing skins for the weapon model on the scr
 
 <br>
 
-<h2> Documents About This Project: </h2>
+<h2>Documents About This Project:</h2>
 
 <br>
 
