@@ -1,5 +1,8 @@
-<p align="center"><span style="color:red; font-size:90px;">Blast Strike</span></p>
+<p align="center"> Welcome to the ceng-407-408-2023-2024-Blast-Strike wiki page!</p>
 
+<p align="center"><span style="background-color:red ; font-size:350px;">Blast Strike</span></p>
+
+<p align="center"> Our Dear Advisor : Dr.Serdar Arslan<p>
 
 # Important Documents:
 
