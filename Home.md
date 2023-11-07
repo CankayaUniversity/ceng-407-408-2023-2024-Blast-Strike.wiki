@@ -1,4 +1,4 @@
-<h2 align="center"><span >Blast Strike</span></h2>
+<h1 align="center"><span >Blast Strike</span></h1>
 
 <p align="center"> Welcome to the ceng-407-408-2023-2024-Blast-Strike wiki page!</p>
 
@@ -36,8 +36,9 @@ These are the minimum features, purchasing skins for the weapon model on the scr
 
 <br>
 
-<h3> Documents About This Project: </h3>
+<h2> Documents About This Project: </h2>
 
+<br>
 
 
 - [CENG 407 Project Work Plan](https://1drv.ms/b/s!AvCansxUAsGAlHv98Yld9cxuoszW?e=gahjxg)
