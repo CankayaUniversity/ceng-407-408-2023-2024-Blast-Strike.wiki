@@ -156,7 +156,11 @@ AWS has everything that’s needed for this infrastructure. Of course, a similar
 <br>
 <br>
 <p align="center">Throughput (Mbps) vs time (Seconds) for noncompeting flows</p>
-<img style="padding-left: 370px" src="https://web.cecs.pdx.edu/~jsnow/wireless_performance/tcp_vs_udp.png" alt="Example Image">
+
+<p align="center">
+  <img src="https://web.cecs.pdx.edu/~jsnow/wireless_performance/tcp_vs_udp.png" 
+    alt="Example Image">
+</p>
 <br>
 
 <br>
