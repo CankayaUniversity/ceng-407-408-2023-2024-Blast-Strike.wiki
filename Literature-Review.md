@@ -4,8 +4,6 @@
 
 ## Contents
 
-## Table of Contents
-
 - [Abstract Part](#abstract-part)
 - [Introduction](#introduction)
   - [1. Mobile Development](#1-mobile-development)
