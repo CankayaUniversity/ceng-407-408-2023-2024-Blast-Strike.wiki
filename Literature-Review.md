@@ -269,22 +269,18 @@ In our quest for innovation, we conducted an in-depth analysis of projects that 
 
 
 <h3>7.References</h3>
-[1.1] Tflite_flutter: Flutter Package (2023) Dart packages. Available at: https://pub.dev/packages/tflite_flutter (Accessed: 09 November 2023). <br>
-[1.2] Ar_flutter_plugin: Flutter Package (2022) Dart packages. Available at: https://pub.dev/packages/ar_flutter_plugin (Accessed: 09 November 2023). <br>
-[1.3] asus4 (no date) Asus4/TF-Lite-Unity-sample: Tensorflow Lite samples on Unity, GitHub. Available at: https://github.com/asus4/tf-lite-unity-sample#tensorflow-lite-for-unity-samples (Accessed: 09 November 2023). <br>
-[2.1]Body segmentation in machine learning: Applications &amp; datasets (2023) Datagen. Available at: https://datagen.tech/guides/pose-estimation/body-segmentation/ (Accessed: 09 November 2023).  <br>
-[2.3.1.1] [updated] BodyPix: Real-time person segmentation in the browser with tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2019/11/updated-bodypix-2.html (Accessed: 09 November 2023).  <br>
-[2.3.1.2] Body segmentation with MediaPipe and Tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2022/01/body-segmentation.html (Accessed: 09 November 2023).  <br>
-[3.4] Elivanov, A. (2022) Real-time game server internals: Basic theory, architecture, optimization, auto-scaling, Medium. Available at: https://betterprogramming.pub/real-time-game-server-internals-basic-theory-architecture-optimization-auto-scaling-b2070aa803d9 (Accessed: 09 November 2023).  <br> 
-[4.1]What is GPS tracking and how does it work?: Azuga (2023) RSS. Available at: https://www.azuga.com/blog/what-is-gps-tracking-and-how-does-it-work (Accessed: 09 November 2023). <br>
-[4.2]Oaikhenan, E. (2022) React native geolocation: A complete tutorial, LogRocket Blog. Available at: https://blog.logrocket.com/react-native-geolocation-complete-tutorial/ (Accessed: 09 November 2023). <br>
-[4.3]Location: Flutter package (2023) Dart packages. Available at: https://pub.dev/packages/location (Accessed: 10 November 2023).<br>
- [5.1]Agency, D. (2022) Best Mobile App Design Tools for developers, DECODE. Available at: https://decode.agency/article/mobile-app-design-tools/ (Accessed: 10 November 2023).   <br>
-
-[5.2]Expertappdevs (2022) Top 13 Artificial Intelligence Mobile App Development tools, Medium. Available at: https://medium.com/@expertappdevs/top-13-artificial-intelligence-mobile-app-development-tools-b65daea09794 (Accessed: 10 November 2023).  <br>
-
-[5.3]ML Kit&nbsp; |&nbsp; google for developers (no date) Google. Available at: https://developers.google.com/ml-kit/ (Accessed: 10 November 2023). 
-
-[5.4]ML Kit&nbsp; |&nbsp; google for developers (no date a) Google. Available at: https://developers.google.com/ml-kit/ (Accessed: 10 November 2023). 
-
-[5.5]Firebase Machine learning&nbsp; |&nbsp; firebase ML (no date) Google. Available at: https://firebase.google.com/docs/ml (Accessed: 10 November 2023). 
+[1] Tflite_flutter: Flutter Package (2023) Dart packages. Available at: https://pub.dev/packages/tflite_flutter (Accessed: 09 November 2023). <br>
+[2] Ar_flutter_plugin: Flutter Package (2022) Dart packages. Available at: https://pub.dev/packages/ar_flutter_plugin (Accessed: 09 November 2023). <br>
+[3] asus4 (no date) Asus4/TF-Lite-Unity-sample: Tensorflow Lite samples on Unity, GitHub. Available at: https://github.com/asus4/tf-lite-unity-sample#tensorflow-lite-for-unity-samples (Accessed: 09 November 2023). <br>
+[4]Body segmentation in machine learning: Applications &amp; datasets (2023) Datagen. Available at: https://datagen.tech/guides/pose-estimation/body-segmentation/ (Accessed: 09 November 2023).  <br>
+[5] [updated] BodyPix: Real-time person segmentation in the browser with tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2019/11/updated-bodypix-2.html (Accessed: 09 November 2023).  <br>
+[6] Body segmentation with MediaPipe and Tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2022/01/body-segmentation.html (Accessed: 09 November 2023).  <br>
+[7] Elivanov, A. (2022) Real-time game server internals: Basic theory, architecture, optimization, auto-scaling, Medium. Available at: https://betterprogramming.pub/real-time-game-server-internals-basic-theory-architecture-optimization-auto-scaling-b2070aa803d9 (Accessed: 09 November 2023).  <br> 
+[8]What is GPS tracking and how does it work?: Azuga (2023) RSS. Available at: https://www.azuga.com/blog/what-is-gps-tracking-and-how-does-it-work (Accessed: 09 November 2023). <br>
+[9]Oaikhenan, E. (2022) React native geolocation: A complete tutorial, LogRocket Blog. Available at: https://blog.logrocket.com/react-native-geolocation-complete-tutorial/ (Accessed: 09 November 2023). <br>
+[10]Location: Flutter package (2023) Dart packages. Available at: https://pub.dev/packages/location (Accessed: 10 November 2023).<br>
+[11]Agency, D. (2022) Best Mobile App Design Tools for developers, DECODE. Available at: https://decode.agency/article/mobile-app-design-tools/ (Accessed: 10 November 2023).   <br>
+[12]Expertappdevs (2022) Top 13 Artificial Intelligence Mobile App Development tools, Medium. Available at: https://medium.com/@expertappdevs/top-13-artificial-intelligence-mobile-app-development-tools-b65daea09794 (Accessed: 10 November 2023).  <br>
+[13]ML Kit&nbsp; |&nbsp; google for developers (no date) Google. Available at: https://developers.google.com/ml-kit/ (Accessed: 10 November 2023). 
+[14]ML Kit&nbsp; |&nbsp; google for developers (no date a) Google. Available at: https://developers.google.com/ml-kit/ (Accessed: 10 November 2023). 
+[15]Firebase Machine learning&nbsp; |&nbsp; firebase ML (no date) Google. Available at: https://firebase.google.com/docs/ml (Accessed: 10 November 2023). 
