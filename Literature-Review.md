@@ -152,7 +152,7 @@ AMQP is suitable for gaming networks because it enables efficient and reliable c
 <h3>3.4 Why AWS?</h3>
 <img src="https://www.simplilearn.com/ice9/free_resources_article_thumb/what_is_aws.jpg" alt="Example Image">
 <br>
-AWS has everything that’s needed for this infrastructure. Of course, a similar infrastructure could be built using other big cloud providers, but AWS has a huge amount of documentation and a large community, so it doesn’t take much time to solve every small problem. But if we neglect this dynamic scaling, DigitalOcean looks like a better option thanks to its simple virtual machine configuration and pricing policy.
+AWS has everything that’s needed for this infrastructure. Of course, a similar infrastructure could be built using other big cloud providers, but AWS has a huge amount of documentation and a large community, so it doesn’t take much time to solve every small problem. But if we neglect this dynamic scaling, DigitalOcean looks like a better option thanks to its simple virtual machine configuration and pricing policy [3.4].
 <br>
 <br>
 <p align="center">Throughput (Mbps) vs time (Seconds) for noncompeting flows</p>
@@ -242,3 +242,5 @@ It’ll allow you to add functionalities to your app, such as: <br>
 [2.1]Body segmentation in machine learning: Applications &amp; datasets (2023) Datagen. Available at: https://datagen.tech/guides/pose-estimation/body-segmentation/ (Accessed: 09 November 2023).  <br>
 [2.3.1.1] [updated] BodyPix: Real-time person segmentation in the browser with tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2019/11/updated-bodypix-2.html (Accessed: 09 November 2023).  <br>
 [2.3.1.2] Body segmentation with MediaPipe and Tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2022/01/body-segmentation.html (Accessed: 09 November 2023).  <br>
+
+[3.4] Elivanov, A. (2022) Real-time game server internals: Basic theory, architecture, optimization, auto-scaling, Medium. Available at: https://betterprogramming.pub/real-time-game-server-internals-basic-theory-architecture-optimization-auto-scaling-b2070aa803d9 (Accessed: 09 November 2023).  <br> 
