@@ -266,11 +266,6 @@ In our quest for innovation, we conducted an in-depth analysis of projects that 
  <li>https://www.theseus.fi/bitstream/handle/10024/337183/Korhola_Samuli.pdf?sequence=2&isAllowed=y</li>
 </ul>
 
-<h2>7.BU REFERANSLAR DEGISECEK</h2>
-[1] https://betterprogramming.pub/real-time-game-server-internals-basic-theory-architecture-optimization-auto-scaling-b2070aa803d9 <br>
-[2.1] https://www.azuga.com/blog/what-is-gps-tracking-and-how-does-it-work <br>
-[2.2] https://blog.logrocket.com/react-native-geolocation-complete-tutorial/ <br>
-[2.3] https://pub.dev/packages/location <br>
 
 
 <h3>7.References</h3>
@@ -284,3 +279,12 @@ In our quest for innovation, we conducted an in-depth analysis of projects that 
 [4.1]What is GPS tracking and how does it work?: Azuga (2023) RSS. Available at: https://www.azuga.com/blog/what-is-gps-tracking-and-how-does-it-work (Accessed: 09 November 2023). <br>
 [4.2]Oaikhenan, E. (2022) React native geolocation: A complete tutorial, LogRocket Blog. Available at: https://blog.logrocket.com/react-native-geolocation-complete-tutorial/ (Accessed: 09 November 2023). <br>
 [4.3]Location: Flutter package (2023) Dart packages. Available at: https://pub.dev/packages/location (Accessed: 10 November 2023).<br>
+ [5.1]Agency, D. (2022) Best Mobile App Design Tools for developers, DECODE. Available at: https://decode.agency/article/mobile-app-design-tools/ (Accessed: 10 November 2023).   <br>
+
+[5.2]Expertappdevs (2022) Top 13 Artificial Intelligence Mobile App Development tools, Medium. Available at: https://medium.com/@expertappdevs/top-13-artificial-intelligence-mobile-app-development-tools-b65daea09794 (Accessed: 10 November 2023).  <br>
+
+[5.3]ML Kit&nbsp; |&nbsp; google for developers (no date) Google. Available at: https://developers.google.com/ml-kit/ (Accessed: 10 November 2023). 
+
+[5.4]ML Kit&nbsp; |&nbsp; google for developers (no date a) Google. Available at: https://developers.google.com/ml-kit/ (Accessed: 10 November 2023). 
+
+[5.5]Firebase Machine learning&nbsp; |&nbsp; firebase ML (no date) Google. Available at: https://firebase.google.com/docs/ml (Accessed: 10 November 2023). 
