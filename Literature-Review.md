@@ -154,7 +154,9 @@ AMQP is suitable for gaming networks because it enables efficient and reliable c
 <br>
 AWS has everything that’s needed for this infrastructure. Of course, a similar infrastructure could be built using other big cloud providers, but AWS has a huge amount of documentation and a large community, so it doesn’t take much time to solve every small problem. But if we neglect this dynamic scaling, DigitalOcean looks like a better option thanks to its simple virtual machine configuration and pricing policy.
 <br>
-<img href="https://www.researchgate.net/profile/Sotirios-Goudos/publication/3050994/figure/fig6/AS:394661706387459@1471106091186/TCP-UDP-performance-comparison.png">
+<br>
+<p align="center">Throughput (Mbps) vs time (Seconds) for noncompeting flows</p>
+<img align="center" src="https://web.cecs.pdx.edu/~jsnow/wireless_performance/tcp_vs_udp.png" alt="Example Image">
 <br>
 
 <br>
