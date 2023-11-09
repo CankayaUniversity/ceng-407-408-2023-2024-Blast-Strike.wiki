@@ -13,6 +13,16 @@ Distinct from conventional FPS games, this multiplayer experience sidesteps the 
 
 In addition to the segmentation feature, the game will integrate a 3D model of a weapon within the game scene, complete with animations. Upon hitting a player, a visual indicator in the form of a red frame surrounding the screen will warn the affected player, accompanied by an in-game shooting effect. Sound effects, particularly firing sounds, will complement the visual cues. As the game seeks to create an immersive experience, real-world sound effects suffice, eliminating the need for additional sound generation.
 
+Player identification within the game scene will be determined using a combination of GPS location, the orientation of the player's device, and an estimated distance from the captured image. This identification will influence gameplay dynamics, where damage incurred and points gained by the shooter will be calculated accordingly.
+
+To heighten the gaming experience, the game will also support firing commands via a Bluetooth controller, allowing players to use compatible Bluetooth weapon controllers during gameplay.
+
+The game setup emulates dynamics akin to popular games like Kahoot, where one player initiates the game while others join and form teams.
+
+For real-time in-game information sharing, the game will employ an AMQP-based message queue structure, ensuring seamless communication between players. Alternatively, different structures may be considered during development stages.
+
+While these outlined features serve as the baseline, the game’s potential for future expansions includes the ability to purchase skins for the in-game weapon models and later diversifying features with different weapon types (machine guns, shotguns, flamethrowers, etc.). Design considerations for these modifiable in-game dynamics are under contemplation, ensuring adaptability and variability within the gaming environment.
+
 <h2>1.Mobile Development</h2>
 <br>
 Mobile development in Unity and Flutter refers to the process of creating mobile apps using the Unity game engine and the Flutter cross-platform UI framework.
@@ -140,6 +150,8 @@ UDP is suitable for gaming networks when low latency is crucial. It offers faste
 AMQP is suitable for gaming networks because it enables efficient and reliable communication between game servers, players, and other components. It provides asynchronous messaging, allowing game systems to exchange data and events without waiting for immediate responses. AMQP's queuing mechanism ensures reliable message delivery, making it ideal for handling real-time events, player interactions, and game state updates. By facilitating seamless communication and coordination in gaming networks, AMQP enhances the overall gaming experience for players.
 
 <h3>3.4 Why AWS?</h3>
+<img src="https://www.simplilearn.com/ice9/free_resources_article_thumb/what_is_aws.jpg" alt="Example Image">
+<br>
 AWS has everything that’s needed for this infrastructure. Of course, a similar infrastructure could be built using other big cloud providers, but AWS has a huge amount of documentation and a large community, so it doesn’t take much time to solve every small problem. But if we neglect this dynamic scaling, DigitalOcean looks like a better option thanks to its simple virtual machine configuration and pricing policy.
 
 
