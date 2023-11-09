@@ -187,7 +187,7 @@ AMQP is suitable for gaming networks because it enables efficient and reliable c
 <h3>3.4 Why AWS?</h3>
 <img src="https://www.simplilearn.com/ice9/free_resources_article_thumb/what_is_aws.jpg" alt="Example Image">
 <br>
-AWS has everything that’s needed for this infrastructure. Of course, a similar infrastructure could be built using other big cloud providers, but AWS has a huge amount of documentation and a large community, so it doesn’t take much time to solve every small problem. But if we neglect this dynamic scaling, DigitalOcean looks like a better option thanks to its simple virtual machine configuration and pricing policy [3.4].
+AWS has everything that’s needed for this infrastructure. Of course, a similar infrastructure could be built using other big cloud providers, but AWS has a huge amount of documentation and a large community, so it doesn’t take much time to solve every small problem. But if we neglect this dynamic scaling, DigitalOcean looks like a better option thanks to its simple virtual machine configuration and pricing policy [7].
 <br>
 <br>
 <p align="center">Throughput (Mbps) vs time (Seconds) for noncompeting flows</p>
