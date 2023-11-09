@@ -263,8 +263,7 @@ It’ll allow you to add functionalities to your app, such as: <br>
 <h2>8.Related Works</h2>
 <li>
  <ul>1.https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</ul>
- <ul>1.https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</ul>
- <ul>1.https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</ul>
+ <ul>2.https://www.theseus.fi/bitstream/handle/10024/337183/Korhola_Samuli.pdf?sequence=2&isAllowed=y</ul>
 </li>
 
 <h2>9.BU REFERANSLAR DEGISECEK</h2>
