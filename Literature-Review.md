@@ -7,6 +7,11 @@ This report provides a comprehensive overview of the intricate interplay between
 <br>
 <h2> Introduction </h2>
 <br>
+The gaming industry is on the brink of a significant evolution with the advent of a multiplayer mobile gaming experience that emulates the thrill of laser tag and paintball within a digital platform. This project endeavors to create an innovative FPS (First Person Shooter) game, merging the excitement of these real-world activities with cutting-edge technology, specifically designed for mobile devices.
+
+Distinct from conventional FPS games, this multiplayer experience sidesteps the necessity for virtual environments and three-dimensional player models. Instead, it leverages real-time body segmentation for shooting detection, allowing damage calculations based on segmented body parts such as head, limbs, and torso. Tensorflow Lite (tflite) is the proposed tool for the segmentation, while the game's structure could be developed using platforms that support tflite, including Flutter, React Native, or Unity.
+
+In addition to the segmentation feature, the game will integrate a 3D model of a weapon within the game scene, complete with animations. Upon hitting a player, a visual indicator in the form of a red frame surrounding the screen will warn the affected player, accompanied by an in-game shooting effect. Sound effects, particularly firing sounds, will complement the visual cues. As the game seeks to create an immersive experience, real-world sound effects suffice, eliminating the need for additional sound generation.
 
 <h2>1.Mobile Development</h2>
 <br>
