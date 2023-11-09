@@ -1,3 +1,7 @@
+<p align = "center">
+<img src="https://img.freepik.com/premium-vector/people-play-paintball-game-flat-vector-illustration-cartoon-player-fighter-warrior-characters-shooting-with-marker-gun-weapons-playing-paintball-military-sport-fight_169479-1195.jpg" alt="Paintball">
+</p>
+
 <h2> Abstract Part </h2>
 <br>
 This report delves into the comprehensive analysis and integration of network, mobile technology, GPS tracking, body segmentation, and an AI module within a mobile application framework. The amalgamation of these components aims to propel the functionality and user experience of mobile applications to new heights. The network section assesses the robustness and efficiency of network connectivity, emphasizing the pivotal role it plays in the seamless operation of mobile applications. Subsequently, the mobile segment scrutinizes the evolving landscape of mobile technology, focusing on enhancing user interactions and accessibility.
