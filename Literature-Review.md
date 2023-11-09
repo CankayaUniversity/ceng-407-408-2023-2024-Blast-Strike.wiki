@@ -5,8 +5,17 @@
 <br>
 
 <h2>1.Mobile Development</h2>
+<br>
+Mobile development in Unity and Flutter refers to the process of creating mobile apps using the Unity game engine and the Flutter cross-platform UI framework.
+
+Unity is a popular game engine that provides a powerful set of tools for creating 2D and 3D games. It also has a number of features that make it well-suited for mobile development, such as support for native rendering and input, as well as a number of pre-built assets and tools.
+
+Flutter is a cross-platform UI framework that allows developers to create native-looking apps for iOS and Android from a single codebase. It is known for its fast development speed, expressive syntax, and rich widget library.
+</br>
 <h3>1.1 Flutter</h3>
 <br>
+
+
 Flutter is a popular choice for cross-platform mobile app development due to its versatility and consistent user experience on both Android and iOS.
 
 Frontend Programming: Flutter's front-end development centers around creating the user interface (UI) and managing user interactions. It utilizes the Dart programming language, known for its speed and reliability.
@@ -43,7 +52,9 @@ Object Recognition: TensorFlow can be used to train models for object recognitio
 Augmented Reality (AR): AR enhances the user's perception of the real world by overlaying digital content through a device's camera.
 
 Object Tracking: AR apps can track and recognize physical objects in real time, providing information, instructions, or entertainment.
+
 Gesture Recognition: Gesture recognition in AR applications enables users to interact with virtual objects and control them.
+
 Machine Learning in AR: TensorFlow's machine learning capabilities can make AR applications smarter by analyzing real-world data and providing context-aware experiences, such as real-time language translation or object identification.
 
 In summary, Unity, in conjunction with TensorFlow, empowers developers to create versatile and intelligent AR applications with object recognition, tracking, and gesture control, enhancing the user's interaction with the real world.
@@ -197,6 +208,9 @@ It’ll allow you to add functionalities to your app, such as: <br>
 
 
 <h3>8.References</h3>
+[1.1] TenserFlow Lite Flutter plugin:tflite_flutter:0.10.3 https://pub.dev/packages/tflite_flutter
+[1.2] Flutter Plugin for (collaborative) Augmented Reality - Supports ARKit for iOS and ARCore for Android devices https://pub.dev/packages/ar_flutter_plugin
+[1.3] TensorFlow Lite for Unity Samples(https://github.com/asus4/tf-lite-unity-sample#tensorflow-lite-for-unity-samples)
 [2.1] Body Segmentation in Machine Learning: Applications and Datasets.DataGen.https://datagen.tech/guides/pose-estimation/body-segmentation/ <br>
 [2.3.1.1] Zhu,T.(2019,February 15).BodyPix: Real-time Person Segmentation in the Browser with TensorFlow.Blog Tensorflow.js.https://blog.tensorflow.org/2019/11/updated-bodypix-2.html <br>
 [2.3.1.2] Grishchenko,I. Bazarevsky,V. Sabie,A. Mayes,J.(2022,January,31).Body Segmentation with MediaPipe and TensorFlow.Blog Tensorflow.js.https://blog.tensorflow.org/2022/01/body-segmentation.html <br>
