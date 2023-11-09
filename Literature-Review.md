@@ -2,6 +2,35 @@
 <img src="https://img.freepik.com/premium-vector/people-play-paintball-game-flat-vector-illustration-cartoon-player-fighter-warrior-characters-shooting-with-marker-gun-weapons-playing-paintball-military-sport-fight_169479-1195.jpg" alt="Paintball">
 </p>
 
+## Table of Contents
+
+- [Abstract Part](#abstract-part)
+- [Introduction](#introduction)
+  - [1. Mobile Development](#1-mobile-development)
+    - [1.1 Flutter](#11-flutter)
+    - [1.2 Unity](#12-unity)
+  - [2. Body Segmentation](#2-body-segmentation)
+    - [2.1 PyTorch](#21-pytorch)
+    - [2.2 YOLO](#22-yolo)
+    - [2.3 Tensorflow](#23-tensorflow)
+      - [2.3.1 Tensorflow Lite](#231-tensorflow-lite)
+      - [2.3.2 BodyPix](#232-bodypix)
+      - [2.3.3 MediaPipe](#233-mediapipe)
+  - [3. Network](#3-network)
+    - [3.1 TCP (Transmission Control Protocol)](#31-tcp-transmission-control-protocol)
+    - [3.2 UDP (User Datagram Protocol)](#32-udp-user-datagram-protocol)
+    - [3.3 AMQP (Advanced Message Queuing Protocol)](#33-amqp-advanced-message-queuing-protocol)
+    - [3.4 Why AWS?](#34-why-aws)
+  - [4. GPS Tracking](#4-gps-tracking)
+    - [4.1 React Native (Geolocation Module)](#41-react-native-geolocation-module)
+    - [4.2 Flutter (Location Module)](#42-flutter-location-module)
+    - [4.3 Utilizing Cross-Platform Capabilities (Android and IOS)](#43-utilizing-cross-platform-capabilities-android-and-ios)
+  - [5. AI Tools for Mobile App Development](#5-ai-tools-for-mobile-app-development)
+    - [5.1 Google’s Machine Learning Kit](#51-googles-machine-learning-kit)
+    - [5.2 Firebase](#52-firebase)
+    - [5.3 CoreML](#53-coreml)
+- [8. References](#8-references)
+
 <h2> Abstract Part </h2>
 <br>
 This report delves into the comprehensive analysis and integration of network, mobile technology, GPS tracking, body segmentation, and an AI module within a mobile application framework. The amalgamation of these components aims to propel the functionality and user experience of mobile applications to new heights. The network section assesses the robustness and efficiency of network connectivity, emphasizing the pivotal role it plays in the seamless operation of mobile applications. Subsequently, the mobile segment scrutinizes the evolving landscape of mobile technology, focusing on enhancing user interactions and accessibility.
