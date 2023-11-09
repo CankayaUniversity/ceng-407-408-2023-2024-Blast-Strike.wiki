@@ -258,7 +258,7 @@ It’ll allow you to add functionalities to your app, such as: <br>
 -Face recognition <br>
 -Barcode recognition <br>
 
-<h2>8.Related Works</h2>
+<h2>6.Related Works</h2>
 <br>
 In our quest for innovation, we conducted an in-depth analysis of projects that mirror our objectives and technological direction. Below, we present a curated list of select examples within the mobile application domain, each with its distinct approach and technological integration.
 <li>
@@ -267,7 +267,7 @@ In our quest for innovation, we conducted an in-depth analysis of projects that 
  <ul>1.https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</ul>
 </li>
 
-<h2>9.BU REFERANSLAR DEGISECEK</h2>
+<h2>6.BU REFERANSLAR DEGISECEK</h2>
 [1] https://betterprogramming.pub/real-time-game-server-internals-basic-theory-architecture-optimization-auto-scaling-b2070aa803d9 <br>
 [2.1] https://www.azuga.com/blog/what-is-gps-tracking-and-how-does-it-work <br>
 [2.2] https://blog.logrocket.com/react-native-geolocation-complete-tutorial/ <br>
@@ -282,7 +282,7 @@ In our quest for innovation, we conducted an in-depth analysis of projects that 
 [3.8] https://firebase.google.com/docs/unity/setup <br>
 
 
-<h3>9.References</h3>
+<h3>7.References</h3>
 [1.1] Tflite_flutter: Flutter Package (2023) Dart packages. Available at: https://pub.dev/packages/tflite_flutter (Accessed: 09 November 2023). <br>
 [1.2] Ar_flutter_plugin: Flutter Package (2022) Dart packages. Available at: https://pub.dev/packages/ar_flutter_plugin (Accessed: 09 November 2023). <br>
 [1.3] asus4 (no date) Asus4/TF-Lite-Unity-sample: Tensorflow Lite samples on Unity, GitHub. Available at: https://github.com/asus4/tf-lite-unity-sample#tensorflow-lite-for-unity-samples (Accessed: 09 November 2023). <br>
@@ -290,4 +290,9 @@ In our quest for innovation, we conducted an in-depth analysis of projects that 
 [2.3.1.1] [updated] BodyPix: Real-time person segmentation in the browser with tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2019/11/updated-bodypix-2.html (Accessed: 09 November 2023).  <br>
 [2.3.1.2] Body segmentation with MediaPipe and Tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2022/01/body-segmentation.html (Accessed: 09 November 2023).  <br>
 
-[3.4] Elivanov, A. (2022) Real-time game server internals: Basic theory, architecture, optimization, auto-scaling, Medium. Available at: https://betterprogramming.pub/real-time-game-server-internals-basic-theory-architecture-optimization-auto-scaling-b2070aa803d9 (Accessed: 09 November 2023).  <br> 
+[3.4] Elivanov, A. (2022) Real-time game server internals: Basic theory, architecture, optimization, auto-scaling, Medium. Available at: https://betterprogramming.pub/real-time-game-server-internals-basic-theory-architecture-optimization-auto-scaling-b2070aa803d9 (Accessed: 09 November 2023).  <br>
+
+[4.1] What is GPS tracking and how does it work?: Azuga (2023) RSS. Available at: https://www.azuga.com/blog/what-is-gps-tracking-and-how-does-it-work (Accessed: 09 November 2023). <br>
+[4.2] Oaikhenan, E. (2022) React native geolocation: A complete tutorial, LogRocket Blog. Available at: https://blog.logrocket.com/react-native-geolocation-complete-tutorial/ (Accessed: 09 November 2023). <br>
+[4.3] Location: Flutter package (2023) Dart packages. Available at: https://pub.dev/packages/location (Accessed: 10 November 2023).<br> 
+ 
