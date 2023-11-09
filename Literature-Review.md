@@ -262,10 +262,10 @@ It’ll allow you to add functionalities to your app, such as: <br>
 
 <h2>6.Related Works</h2>
 In our quest for innovation, we conducted an in-depth analysis of projects that mirror our objectives and technological direction. Below, we present a curated list of select examples within the mobile application domain, each with its distinct approach and technological integration.
-<li>
- <ul>1.https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</ul>
- <ul>2.https://www.theseus.fi/bitstream/handle/10024/337183/Korhola_Samuli.pdf?sequence=2&isAllowed=y</ul>
-</li>
+<ul>
+ <li>1.https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</li>
+ <li>2.https://www.theseus.fi/bitstream/handle/10024/337183/Korhola_Samuli.pdf?sequence=2&isAllowed=y</li>
+</ul>
 
 <h2>7.BU REFERANSLAR DEGISECEK</h2>
 [1] https://betterprogramming.pub/real-time-game-server-internals-basic-theory-architecture-optimization-auto-scaling-b2070aa803d9 <br>
