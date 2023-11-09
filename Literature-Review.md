@@ -1,7 +1,9 @@
--ABSTRACT PART-
+<h2> Abstract Part </h2>
 <br>
+ This research introduce to core concepts about blast strike project. We will examine the project with five parts. Every part of the this docuement include possible technologies uses. When we researched the technologies we utilized to scientific essays, up to date web sites, blogs and other beneficial materials. 
 
--INTRODUCTION-
+<br>
+<h2> Introduction </h2>
 <br>
 
 <h2>1.Mobile Development</h2>
