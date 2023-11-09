@@ -208,7 +208,9 @@ AWS has everything that’s needed for this infrastructure. Of course, a similar
 
 GPS tracking relies on a network of 24 satellites orbiting the Earth and ground-based devices. It enables the precise determination of the location of an individual or object on Earth. The system collects and utilizes three distinct sets of data: positioning, navigation, and timing. GPS tracking systems collect location data, providing the ability to track and trace movements, analyze routes, and monitor the real-time location of assets or individuals. GPS tracking technology provides precise and near real-time location information, enabling businesses, governments, and individuals to make informed decisions, enhance safety measures, and optimize operations.
 
-<img src="https://cdn.mos.cms.futurecdn.net/7fMesPDQgaB5W3Zx6YZePJ.jpg" alt="GPS" width = 1280 height = 720>
+<p align="center">
+<img src="https://svarioda.lt/img/bba877b95e2bb2d39c17d1c7c1c5346f.jpg" alt="GPS" width = 1280 height = 720>
+</p>
 
 <h3>4.1 React Native (Geolocation Module)</h3>
 
