@@ -236,7 +236,7 @@ It’ll allow you to add functionalities to your app, such as: <br>
 <h3>8.References</h3>
 [1.1] Tflite_flutter: Flutter Package (2023) Dart packages. Available at: https://pub.dev/packages/tflite_flutter (Accessed: 09 November 2023). <br>
 [1.2] Ar_flutter_plugin: Flutter Package (2022) Dart packages. Available at: https://pub.dev/packages/ar_flutter_plugin (Accessed: 09 November 2023). <br>
-[1.3] asus4 (no date) Asus4/TF-Lite-Unity-sample: Tensorflow Lite samples on Unity, GitHub. Available at: https://github.com/asus4/tf-lite-unity-sample#tensorflow-lite-for-unity-samples (Accessed: 09 November 2023). 
+[1.3] asus4 (no date) Asus4/TF-Lite-Unity-sample: Tensorflow Lite samples on Unity, GitHub. Available at: https://github.com/asus4/tf-lite-unity-sample#tensorflow-lite-for-unity-samples (Accessed: 09 November 2023). <br>
 [2.1]Body segmentation in machine learning: Applications &amp; datasets (2023) Datagen. Available at: https://datagen.tech/guides/pose-estimation/body-segmentation/ (Accessed: 09 November 2023).  <br>
 [2.3.1.1] [updated] BodyPix: Real-time person segmentation in the browser with tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2019/11/updated-bodypix-2.html (Accessed: 09 November 2023).  <br>
 [2.3.1.2] Body segmentation with MediaPipe and Tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2022/01/body-segmentation.html (Accessed: 09 November 2023).  <br>
