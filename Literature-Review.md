@@ -263,8 +263,9 @@ It’ll allow you to add functionalities to your app, such as: <br>
 <h2>6.Related Works</h2>
 In our quest for innovation, we conducted an in-depth analysis of projects that mirror our objectives and technological direction. Below, we present a curated list of select examples within the mobile application domain, each with its distinct approach and technological integration.
 <ul>
- <li>1.https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</li>
- <li>2.https://www.theseus.fi/bitstream/handle/10024/337183/Korhola_Samuli.pdf?sequence=2&isAllowed=y</li>
+ <li>https://ar-warriors-weapon-camera-augmented-shooter.softonic.com.tr/android (Youtube link :https://youtu.be/x20IrgAKuZw)</li>
+ <li>https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</li>
+ <li>https://www.theseus.fi/bitstream/handle/10024/337183/Korhola_Samuli.pdf?sequence=2&isAllowed=y</li>
 </ul>
 
 <h2>7.BU REFERANSLAR DEGISECEK</h2>
