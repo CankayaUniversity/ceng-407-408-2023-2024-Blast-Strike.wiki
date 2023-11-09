@@ -2,7 +2,7 @@
 <img src="https://img.freepik.com/premium-vector/people-play-paintball-game-flat-vector-illustration-cartoon-player-fighter-warrior-characters-shooting-with-marker-gun-weapons-playing-paintball-military-sport-fight_169479-1195.jpg" alt="Paintball">
 </p>
 
-## Table of Contents
+## Contents
 
 - [Abstract Part](#abstract-part)
 - [Introduction](#introduction)
@@ -29,7 +29,7 @@
     - [5.1 Google’s Machine Learning Kit](#51-googles-machine-learning-kit)
     - [5.2 Firebase](#52-firebase)
     - [5.3 CoreML](#53-coreml)
-- [8. References](#8-references)
+- [8. References](#8-References)
 
 <h2> Abstract Part </h2>
 <br>
