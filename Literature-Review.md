@@ -117,7 +117,7 @@ In summary, Unity, in conjunction with TensorFlow, empowers developers to create
 <h2>2.Body Segmentation</h2>
 <img src="https://1.bp.blogspot.com/-dFZsWBae_xw/Xc7hlKNnD5I/AAAAAAAAA6E/_i9OArOmEJwtopFGT2wat1jnhDgYDsR6ACLcBGAsYHQ/s1600/5.png" alt="BodySegmentation" width = 1280 height = 720>
 
-Body segmentation refers to the process of identifying and isolating individual body parts or segments in an image or video. It is also known as human parsing. This typically includes tasks such as segmenting the human body into different regions, such as the head, torso, arms, and legs [2.1]. In the body segmentation we can use a lot of different Deep Learning tools. Such as, Tensorflow, PyTorch, YOLO etc. We will examine all three tools, but our main focus will be tensorflow.
+Body segmentation refers to the process of identifying and isolating individual body parts or segments in an image or video. It is also known as human parsing. This typically includes tasks such as segmenting the human body into different regions, such as the head, torso, arms, and legs [4]. In the body segmentation we can use a lot of different Deep Learning tools. Such as, Tensorflow, PyTorch, YOLO etc. We will examine all three tools, but our main focus will be tensorflow.
 <br>
 
 <h3>2.1 PyTorch</h3>
@@ -132,7 +132,7 @@ YOLO-NAS is the latest state-of-the-art object detection model released by Deci 
 TensorFlow is a free and open-source software library for machine learning and artificial intelligence. It can be used across a range of tasks but has a particular focus on training and inference of deep neural networks.
 
 <h4>2.3.1 Tensorflow Lite</h4>
-TensorFlow Lite lets you run TensorFlow machine learning (ML) models in your Android apps. The TensorFlow Lite system provides prebuilt and customizable execution environments for running models on Android quickly and efficiently, including options for hardware acceleration. We can use BodyPix [2.3.1.1]  and MediaPipe [2.3.1.2] with Tensorflow Lite in the mobile devices.
+TensorFlow Lite lets you run TensorFlow machine learning (ML) models in your Android apps. The TensorFlow Lite system provides prebuilt and customizable execution environments for running models on Android quickly and efficiently, including options for hardware acceleration. We can use BodyPix [5]  and MediaPipe [6] with Tensorflow Lite in the mobile devices.
 
 <h4>2.3.2 BodyPix</h4> 
 BodyPix is an open-source machine learning model developed by Google that allows for the estimation of human bodies in images and videos. It enables the real-time segmentation of a person's body into distinct parts, such as the left arm, right arm, torso, and legs, without the need for specialized depth sensors. BodyPix is particularly known for its ability to provide detailed and accurate body segmentation in real time.
