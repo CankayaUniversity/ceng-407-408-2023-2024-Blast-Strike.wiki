@@ -258,7 +258,10 @@ It’ll allow you to add functionalities to your app, such as: <br>
 -Face recognition <br>
 -Barcode recognition [5.8] <br>
 
-<h2>6.Related Works</h2>
+<h2>6.Conclusion</h2>
+<br>
+
+<h2>7.Related Works</h2>
 In our quest for innovation, we conducted an in-depth analysis of projects that mirror our objectives and technological direction. Below, we present a curated list of select examples within the mobile application domain, each with its distinct approach and technological integration.
 <ul>
  <li>https://ar-warriors-weapon-camera-augmented-shooter.softonic.com.tr/android
@@ -269,7 +272,7 @@ In our quest for innovation, we conducted an in-depth analysis of projects that 
 
 
 
-<h3>7.References</h3>
+<h3>8.References</h3>
 [1] Tflite_flutter: Flutter Package (2023) Dart packages. Available at: https://pub.dev/packages/tflite_flutter (Accessed: 09 November 2023). <br>
 [2] Ar_flutter_plugin: Flutter Package (2022) Dart packages. Available at: https://pub.dev/packages/ar_flutter_plugin (Accessed: 09 November 2023). <br>
 [3] asus4 (no date) Asus4/TF-Lite-Unity-sample: Tensorflow Lite samples on Unity, GitHub. Available at: https://github.com/asus4/tf-lite-unity-sample#tensorflow-lite-for-unity-samples (Accessed: 09 November 2023). <br>
