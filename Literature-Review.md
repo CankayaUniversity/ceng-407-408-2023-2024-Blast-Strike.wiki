@@ -230,19 +230,19 @@ Both the React Native Geolocation and Flutter's location modules are usable on b
 In the ever-evolving landscape of mobile app development, developers are constantly seeking ways to enhance user experiences and streamline development processes. In this quest for improvement, Artificial Intelligence (AI) has emerged as a transformative force. AI tools have revolutionized the way mobile apps are created and used, offering developers a powerful set of capabilities to build smarter, more efficient, and user-centric applications. 
 
 <h3>5.1 Google’s Machine Learning Kit</h3>
-Google's Machine Learning Kit stands out as the most extensively employed AI-driven software development tool in the current market. This sophisticated yet user-friendly tool serves as a conduit for Google's formidable machine learning capabilities, specifically tailored for mobile developers. Functioning as Google's Software Development Kit (SDK) for app development, ML Kit facilitates the seamless integration of machine learning functionalities into mobile applications. Compatible with both Android and iOS devices, ML Kit contributes to a more immersive and personalized user experience. Notably, the processing tasks of ML Kit occur locally on the device, ensuring swift performance for real-time applications, such as camera-input processing. Its offline functionality allows for the processing of images and text, maintaining data on the device. Additionally, ML Kit is offered free of charge and seamlessly interfaces with other cloud AI services from Google, such as Google Cloud Vision AI. <br> <br>
+Google's Machine Learning Kit stands out as the most extensively employed AI-driven software development tool in the current market. This sophisticated yet user-friendly tool serves as a conduit for Google's formidable machine learning capabilities, specifically tailored for mobile developers. Functioning as Google's Software Development Kit (SDK) for app development, ML Kit facilitates the seamless integration of machine learning functionalities into mobile applications. Compatible with both Android and iOS devices, ML Kit contributes to a more immersive and personalized user experience. Notably, the processing tasks of ML Kit occur locally on the device, ensuring swift performance for real-time applications, such as camera-input processing. Its offline functionality allows for the processing of images and text, maintaining data on the device. Additionally, ML Kit is offered free of charge and seamlessly interfaces with other cloud AI services from Google, such as Google Cloud Vision AI [5.1]. <br> <br>
 
 It is possible to add AI-powered features to your product, such as: <br>
 -Barcode scanning <br>
 -Text recognition <br>
 -Face recognition <br>
 -Real-time object recognition and tracking <br>
--Digital ink recognition <br> <br>
+-Digital ink recognition [5.2] <br> <br>
 
-The ML Kit for Flutter by Google comprises a collection of Flutter plugins designed to empower Flutter applications in leveraging Google's independent ML Kit. Furthermore, the integration of ML Kit with Unity is also a viable option.
+The ML Kit for Flutter by Google comprises a collection of Flutter plugins designed to empower Flutter applications in leveraging Google's independent ML Kit. Furthermore, the integration of ML Kit with Unity is also a viable option [5.3, 5.4].
 
 <h3>5.2 Firebase</h3>
-Firebase Machine Learning serves as a mobile SDK that seamlessly integrates Google's advanced machine learning capabilities into both Android and Apple applications, offering a potent and user-friendly solution. Regardless of your level of experience with machine learning, you can easily implement the desired functionality with just a few lines of code. Additionally, Firebase ML offers convenient APIs, enabling the utilization of custom TensorFlow Lite models within your mobile apps. Furthermore, it allows the configuration of Flutter applications and Unity projects to establish connections with Firebase.
+Firebase Machine Learning serves as a mobile SDK that seamlessly integrates Google's advanced machine learning capabilities into both Android and Apple applications, offering a potent and user-friendly solution. Regardless of your level of experience with machine learning, you can easily implement the desired functionality with just a few lines of code. Additionally, Firebase ML offers convenient APIs, enabling the utilization of custom TensorFlow Lite models within your mobile apps. Furthermore, it allows the configuration of Flutter applications and Unity projects to establish connections with Firebase [5.5, 5.6, 5.7].
 
 <h3>5.3 CoreML</h3>
 CoreML stands as Apple's framework, providing the means to incorporate machine learning (ML) models into your iOS application. It is both cost-free and harmonizes seamlessly with Apple's array of frameworks and development tools. The key benefit of CoreML lies in its simplification of the ML model integration process into your application, featuring a user-friendly drag-and-drop interface for enhanced ease of use.
@@ -256,33 +256,23 @@ It’ll allow you to add functionalities to your app, such as: <br>
 -Sentiment analysis <br>
 -Audio transcription <br>
 -Face recognition <br>
--Barcode recognition <br>
+-Barcode recognition [5.8] <br>
 
-<h2>6.Related Works</h2>
-<br>
-In our quest for innovation, we conducted an in-depth analysis of projects that mirror our objectives and technological direction. Below, we present a curated list of select examples within the mobile application domain, each with its distinct approach and technological integration.
+<h2>8.Related Works</h2>
 <li>
  <ul>1.https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</ul>
  <ul>1.https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</ul>
  <ul>1.https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</ul>
 </li>
 
-<h2>6.BU REFERANSLAR DEGISECEK</h2>
+<h2>9.BU REFERANSLAR DEGISECEK</h2>
 [1] https://betterprogramming.pub/real-time-game-server-internals-basic-theory-architecture-optimization-auto-scaling-b2070aa803d9 <br>
 [2.1] https://www.azuga.com/blog/what-is-gps-tracking-and-how-does-it-work <br>
 [2.2] https://blog.logrocket.com/react-native-geolocation-complete-tutorial/ <br>
 [2.3] https://pub.dev/packages/location <br>
-[3.1] https://chat.openai.com/  <br>
-[3.2] https://decode.agency/article/ai-mobile-app-development-tools/  <br>
-[3.3] https://medium.com/@expertappdevs/top-13-artificial-intelligence-mobile-app-development-tools-b65daea09794  <br>
-[3.4] https://pub.dev/packages/google_ml_kit  <br>
-[3.5] https://www.quora.com/Is-it-possible-to-integrate-a-Google-ML-kit-with-Unity  <br>
-[3.6] https://firebase.google.com/docs/ml <br>
-[3.7] https://firebase.google.com/docs/flutter/setup?platform=ios <br>
-[3.8] https://firebase.google.com/docs/unity/setup <br>
 
 
-<h3>7.References</h3>
+<h3>9.References</h3>
 [1.1] Tflite_flutter: Flutter Package (2023) Dart packages. Available at: https://pub.dev/packages/tflite_flutter (Accessed: 09 November 2023). <br>
 [1.2] Ar_flutter_plugin: Flutter Package (2022) Dart packages. Available at: https://pub.dev/packages/ar_flutter_plugin (Accessed: 09 November 2023). <br>
 [1.3] asus4 (no date) Asus4/TF-Lite-Unity-sample: Tensorflow Lite samples on Unity, GitHub. Available at: https://github.com/asus4/tf-lite-unity-sample#tensorflow-lite-for-unity-samples (Accessed: 09 November 2023). <br>
@@ -290,9 +280,4 @@ In our quest for innovation, we conducted an in-depth analysis of projects that 
 [2.3.1.1] [updated] BodyPix: Real-time person segmentation in the browser with tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2019/11/updated-bodypix-2.html (Accessed: 09 November 2023).  <br>
 [2.3.1.2] Body segmentation with MediaPipe and Tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2022/01/body-segmentation.html (Accessed: 09 November 2023).  <br>
 
-[3.4] Elivanov, A. (2022) Real-time game server internals: Basic theory, architecture, optimization, auto-scaling, Medium. Available at: https://betterprogramming.pub/real-time-game-server-internals-basic-theory-architecture-optimization-auto-scaling-b2070aa803d9 (Accessed: 09 November 2023).  <br>
-
-[4.1] What is GPS tracking and how does it work?: Azuga (2023) RSS. Available at: https://www.azuga.com/blog/what-is-gps-tracking-and-how-does-it-work (Accessed: 09 November 2023). <br>
-[4.2] Oaikhenan, E. (2022) React native geolocation: A complete tutorial, LogRocket Blog. Available at: https://blog.logrocket.com/react-native-geolocation-complete-tutorial/ (Accessed: 09 November 2023). <br>
-[4.3] Location: Flutter package (2023) Dart packages. Available at: https://pub.dev/packages/location (Accessed: 10 November 2023).<br> 
- 
+[3.4] Elivanov, A. (2022) Real-time game server internals: Basic theory, architecture, optimization, auto-scaling, Medium. Available at: https://betterprogramming.pub/real-time-game-server-internals-basic-theory-architecture-optimization-auto-scaling-b2070aa803d9 (Accessed: 09 November 2023).  <br> 
