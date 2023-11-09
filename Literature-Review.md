@@ -29,9 +29,9 @@
     - [5.1 Google’s Machine Learning Kit](#51-googles-machine-learning-kit)
     - [5.2 Firebase](#52-firebase)
     - [5.3 CoreML](#53-coreml)
-- [6. Related Works](#6-related-works)
-- [7. References](#7-references)
-
+- [6. Conclusion](#6-conclusion)
+- [7. Related Works](#7-related-works)
+- [8. References](#8-references)
 
 <h2> Abstract Part </h2>
 <br>
