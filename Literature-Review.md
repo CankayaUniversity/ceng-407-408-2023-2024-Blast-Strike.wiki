@@ -198,5 +198,5 @@ It’ll allow you to add functionalities to your app, such as: <br>
 
 <h3>8.References</h3>
 [2.1] Body Segmentation in Machine Learning: Applications and Datasets.DataGen.https://datagen.tech/guides/pose-estimation/body-segmentation/ <br>
-[2.3.1.1] Zhu,T.(2019,February 15).BodyPix: Real-time Person Segmentation in the Browser with TensorFlow.js.https://blog.tensorflow.org/2019/11/updated-bodypix-2.html <br>
-[2.3.1.2] Grishchenko,I. Bazarevsky,V. Sabie,A. Mayes,J.(2022,January,31).Body Segmentation with MediaPipe and TensorFlow.js.https://blog.tensorflow.org/2022/01/body-segmentation.html <br>
+[2.3.1.1] Zhu,T.(2019,February 15).BodyPix: Real-time Person Segmentation in the Browser with TensorFlow.Blog Tensorflow.js.https://blog.tensorflow.org/2019/11/updated-bodypix-2.html <br>
+[2.3.1.2] Grishchenko,I. Bazarevsky,V. Sabie,A. Mayes,J.(2022,January,31).Body Segmentation with MediaPipe and TensorFlow.Blog Tensorflow.js.https://blog.tensorflow.org/2022/01/body-segmentation.html <br>
