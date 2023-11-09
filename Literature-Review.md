@@ -4,6 +4,8 @@
 
 ## Contents
 
+## Table of Contents
+
 - [Abstract Part](#abstract-part)
 - [Introduction](#introduction)
   - [1. Mobile Development](#1-mobile-development)
@@ -29,7 +31,9 @@
     - [5.1 Google’s Machine Learning Kit](#51-googles-machine-learning-kit)
     - [5.2 Firebase](#52-firebase)
     - [5.3 CoreML](#53-coreml)
-- [8. References](#8-References)
+- [8. Related Works](#8-related-works)
+- [9. References](#9-references)
+
 
 <h2> Abstract Part </h2>
 <br>
