@@ -242,6 +242,6 @@ It’ll allow you to add functionalities to your app, such as: <br>
 
 [1.3] TensorFlow Lite for Unity Samples https://github.com/asus4/tf-lite-unity-sample#tensorflow-lite-for-unity-samples
 
-[2.1] Body Segmentation in Machine Learning: Applications and Datasets.DataGen.https://datagen.tech/guides/pose-estimation/body-segmentation/ <br>
-[2.3.1.1] Zhu,T.(2019,February 15).BodyPix: Real-time Person Segmentation in the Browser with TensorFlow.Blog Tensorflow.js.https://blog.tensorflow.org/2019/11/updated-bodypix-2.html <br>
-[2.3.1.2] Grishchenko,I. Bazarevsky,V. Sabie,A. Mayes,J.(2022,January,31).Body Segmentation with MediaPipe and TensorFlow.Blog Tensorflow.js.https://blog.tensorflow.org/2022/01/body-segmentation.html <br>
+[2.1]Body segmentation in machine learning: Applications &amp; datasets (2023) Datagen. Available at: https://datagen.tech/guides/pose-estimation/body-segmentation/ (Accessed: 09 November 2023).  <br>
+[2.3.1.1] [updated] BodyPix: Real-time person segmentation in the browser with tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2019/11/updated-bodypix-2.html (Accessed: 09 November 2023).  <br>
+[2.3.1.2] Body segmentation with MediaPipe and Tensorflow.js (no date) The TensorFlow Blog. Available at: https://blog.tensorflow.org/2022/01/body-segmentation.html (Accessed: 09 November 2023).  <br>
