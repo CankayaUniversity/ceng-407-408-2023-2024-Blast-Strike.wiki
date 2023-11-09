@@ -61,6 +61,7 @@ In summary, Unity, in conjunction with TensorFlow, empowers developers to create
 </br>
 
 <h2>2.Body Segmentation</h2>
+![BodySegmentation](https://www.google.com/search?q=body+segmentation&sca_esv=580917885&tbm=isch&sxsrf=AM9HkKmWyU7kPEo3gSDZ-aZzFKvWCS38fA:1699557838123&source=lnms&sa=X&ved=2ahUKEwi8nt2p0reCAxV7VPEDHUpcBTQQ_AUoAXoECAIQAw&biw=1920&bih=955&dpr=1#imgrc=NU2OyH4ycH60yM)
 Body segmentation refers to the process of identifying and isolating individual body parts or segments in an image or video. It is also known as human parsing. This typically includes tasks such as segmenting the human body into different regions, such as the head, torso, arms, and legs [2.1]. In the body segmentation we can use a lot of different Deep Learning tools. Such as, Tensorflow, PyTorch, YOLO etc. We will examine all three tools, but our main focus will be tensorflow.
 <br>
 
