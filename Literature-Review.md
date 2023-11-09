@@ -285,6 +285,6 @@ In our quest for innovation, we conducted an in-depth analysis of projects that 
 [10]Location: Flutter package (2023) Dart packages. Available at: https://pub.dev/packages/location (Accessed: 10 November 2023).<br>
 [11]Agency, D. (2022) Best Mobile App Design Tools for developers, DECODE. Available at: https://decode.agency/article/mobile-app-design-tools/ (Accessed: 10 November 2023).   <br>
 [12]Expertappdevs (2022) Top 13 Artificial Intelligence Mobile App Development tools, Medium. Available at: https://medium.com/@expertappdevs/top-13-artificial-intelligence-mobile-app-development-tools-b65daea09794 (Accessed: 10 November 2023).  <br>
-[13]ML Kit&nbsp; |&nbsp; google for developers (no date) Google. Available at: https://developers.google.com/ml-kit/ (Accessed: 10 November 2023). 
-[14]ML Kit&nbsp; |&nbsp; google for developers (no date a) Google. Available at: https://developers.google.com/ml-kit/ (Accessed: 10 November 2023). 
-[15]Firebase Machine learning&nbsp; |&nbsp; firebase ML (no date) Google. Available at: https://firebase.google.com/docs/ml (Accessed: 10 November 2023). 
+[13]ML Kit&nbsp; |&nbsp; google for developers (no date) Google. Available at: https://developers.google.com/ml-kit/ (Accessed: 10 November 2023). <br> 
+[14]ML Kit&nbsp; |&nbsp; google for developers (no date a) Google. Available at: https://developers.google.com/ml-kit/ (Accessed: 10 November 2023).  <br>
+[15]Firebase Machine learning&nbsp; |&nbsp; firebase ML (no date) Google. Available at: https://firebase.google.com/docs/ml (Accessed: 10 November 2023). <br> 
