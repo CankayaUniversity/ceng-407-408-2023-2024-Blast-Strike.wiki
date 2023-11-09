@@ -259,6 +259,8 @@ It’ll allow you to add functionalities to your app, such as: <br>
 -Barcode recognition <br>
 
 <h2>8.Related Works</h2>
+<br>
+In our quest for innovation, we conducted an in-depth analysis of projects that mirror our objectives and technological direction. Below, we present a curated list of select examples within the mobile application domain, each with its distinct approach and technological integration.
 <li>
  <ul>1.https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</ul>
  <ul>1.https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</ul>
