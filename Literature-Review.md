@@ -285,7 +285,6 @@ In our quest for innovation, we conducted an in-depth analysis of projects that 
 
 AR Warriors features a variety of game modes, including team deathmatch, capture the flag, and free-for-all. Players can also choose from a variety of different weapons and equipment, each with its own unique strengths and weaknesses.
 
-AR Warriors is a popular AR game that has been praised for its innovative gameplay and immersive experience. It is a great option for anyone looking for a fun and challenging new way to play mobile games. 
  <li>https://ar-warriors-weapon-camera-augmented-shooter.softonic.com.tr/android
  (Youtube link :https://youtu.be/x20IrgAKuZw)</li>
  <h3>demo1</h3>
