@@ -86,6 +86,10 @@ Server-Side Logic: The backend handles business logic, authentication, and data 
 
 Authentication and Security: Backend development ensures data security and implements user authentication systems, safeguarding user data.
 
+AR in Flutter:Augmented Reality (AR) in Flutter involves integrating AR features into mobile applications using the Flutter framework. AR enhances the real-world environment by overlaying digital content, creating interactive and immersive experiences. It supports both ArCore(for android) and Arkit(for ios)[2]  
+
+TenserFlow Lite:TensorFlow Lite is a lightweight version of Google's machine learning framework optimized for mobile and edge devices. Combining Flutter with TensorFlow Lite allows developers to integrate machine learning capabilities seamlessly into their mobile applications.[1]
+
 In summary, Flutter offers a comprehensive solution for both frontend and backend development, making it a well-rounded choice for cross-platform mobile app development.
 </br>
 
@@ -109,7 +113,7 @@ Object Tracking: AR apps can track and recognize physical objects in real time, 
 
 Gesture Recognition: Gesture recognition in AR applications enables users to interact with virtual objects and control them.
 
-Machine Learning in AR: TensorFlow's machine learning capabilities can make AR applications smarter by analyzing real-world data and providing context-aware experiences, such as real-time language translation or object identification.
+Machine Learning in AR: TensorFlow's machine learning capabilities can make AR applications smarter by analyzing real-world data and providing context-aware experiences, such as real-time language translation or object identification.[3]
 
 In summary, Unity, in conjunction with TensorFlow, empowers developers to create versatile and intelligent AR applications with object recognition, tracking, and gesture control, enhancing the user's interaction with the real world.
 </br>
