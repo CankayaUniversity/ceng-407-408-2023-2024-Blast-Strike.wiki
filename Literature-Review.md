@@ -259,7 +259,18 @@ It’ll allow you to add functionalities to your app, such as: <br>
 -Barcode recognition [11] <br>
 
 <h2>6.Conclusion</h2>
-<br>
+
+In this article, we examined our mobile game application Blast Strike which users can play interactive first person shooter game on their mobile phones with their friends or family. Blast Strike serves a great environment for playing real time first person shooter game to the users.
+
+This report explores the integration of essential components—network infrastructure, mobile technology, GPS tracking, body segmentation, and artificial intelligence—within the framework of mobile applications. The overarching goal is to showcase how these elements can collaboratively enhance user experiences and functionality. The discussion encompasses network protocols, cross-platform mobile development using Flutter and Unity, real-time body segmentation tools like TensorFlow Lite, GPS tracking capabilities in React Native and Flutter, and the integration of artificial intelligence through tools like Google's ML Kit, Firebase, and CoreML. This holistic exploration illustrates the collective impact of these technologies in shaping the landscape of mobile applications, showcasing their versatility and potential across various applications beyond the specific example of a First Person Shooter (FPS) game.
+
+Overall, Blast Strike offers quite unique features to the users. It's a great approach to creating a real time environment that users can play  first person shooter game with their companies.If you're looking for an experience like laser tag or paintball that you can quickly play with your friends on your mobile phone, Blast Strike is worth checking out.
+
+As mentioned, there is no mobile application game on the market like our ones. There are several distinct applications that includes body segmentation, gps tracking and AI models. However, our game is aiming to mix all important feautures and expose a great user friendly mobile application. 
+
+</br>
+
+
 
 <h2>7.Related Works</h2>
 In our quest for innovation, we conducted an in-depth analysis of projects that mirror our objectives and technological direction. Below, we present a curated list of select examples within the mobile application domain, each with its distinct approach and technological integration.
