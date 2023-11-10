@@ -287,12 +287,11 @@ AR Warriors features a variety of game modes, including team deathmatch, capture
 
  <li>https://ar-warriors-weapon-camera-augmented-shooter.softonic.com.tr/android
  (Youtube link :https://youtu.be/x20IrgAKuZw)</li>
- <h3>demo1</h3>
+
+ <h3>7.1 Development Related</h3>
 
  <li>https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</li>
  <li>https://www.theseus.fi/bitstream/handle/10024/337183/Korhola_Samuli.pdf?sequence=2&isAllowed=y</li>
-
-
 
 
 <h3>8.References</h3>
