@@ -280,7 +280,7 @@ As mentioned, there is no mobile application game on the market like our ones. T
 <h2>7.Related Works</h2>
 In our quest for innovation, we conducted an in-depth analysis of projects that mirror our objectives and technological direction. Below, we present a curated list of select examples within the mobile application domain, each with its distinct approach and technological integration.
  <h3>AR Warriors</h3>
-  It is a free mobile app that allows players to battle each other in the real world using their smartphones. The game uses AR technology to overlay digital characters and objects onto the user's camera view, creating a seamless experience where players can feel like they are actually fighting in a real battle. However, it can not exist on the store market.
+  It is a free mobile app that allows players to battle each other in the real world using their smartphones. The game uses AR technology to overlay digital characters and objects onto the user's camera view, creating a seamless experience where players can feel like they are actually fighting in a real battle. However, it is not exist on the google play store or app store.
 
 AR Warriors features a variety of game modes, including team deathmatch, capture the flag, and free-for-all. Players can also choose from a variety of different weapons and equipment, each with its own unique strengths and weaknesses.
 
