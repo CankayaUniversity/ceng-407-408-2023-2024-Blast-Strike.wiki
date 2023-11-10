@@ -299,10 +299,10 @@ In our quest for innovation, we conducted an in-depth analysis of projects that 
 [8]What is GPS tracking and how does it work?: Azuga (2023) RSS. Available at: https://www.azuga.com/blog/what-is-gps-tracking-and-how-does-it-work (Accessed: 09 November 2023). <br>
 [9]Oaikhenan, E. (2022) React native geolocation: A complete tutorial, LogRocket Blog. Available at: https://blog.logrocket.com/react-native-geolocation-complete-tutorial/ (Accessed: 09 November 2023). <br>
 [10] Location: Flutter package (2023) Dart packages. Available at: https://pub.dev/packages/location (Accessed: 10 November 2023). <br>
-[11] Karlo Michanovic, August 11 2023, Top AI tools for mobile app development, Decode. Available at: https://decode.agency/article/ai-mobile-app-development-tools/ <br>
-[12] expertappdevs, July 21 2022, Top 13 Artificial Intelligence Mobile App Development Tools, Medium. Available at: https://medium.com/@expertappdevs/top-13-artificial-intelligence-mobile-app-development-tools-b65daea09794 <br>
-[13] flutter-ml.dev, November 3 2023, Google_ml_kit 0.16.3, pub.dev. Available at: https://pub.dev/packages/google_ml_kit <br>
-[14] AbhijEet Kumar, March 18 2023, Is it possible to integrate a Google ML kit with Unity?, Quora. Available at: https://www.quora.com/Is-it-possible-to-integrate-a-Google-ML-kit-with-Unity <br>
-[15] September 31 2023, Firebase Machine Learning, Firebase. Available at: https://firebase.google.com/docs/ml <br>
-[16] November 9 2023, Add Firebase to Your Flutter App, Firebase. Available at: https://firebase.google.com/docs/flutter/setup?platform=ios <br>
-[17] November 7 2023, Add Firebase to Your Unity Project, Firebase. Available at: https://firebase.google.com/docs/unity/setup <br>
+[11]Agency, D. (2022) Best Mobile App Design Tools for developers, DECODE. Available at: https://decode.agency/article/mobile-app-design-tools/ (Accessed: 8 November 2023).   <br>
+[12]Expertappdevs (2022) Top 13 Artificial Intelligence Mobile App Development tools, Medium. Available at: https://medium.com/@expertappdevs/top-13-artificial-intelligence-mobile-app-development-tools-b65daea09794 (Accessed: 8 November 2023).  <br>
+[13]Location: Flutter package (2023) Dart packages. Available at: https://pub.dev/packages/location (Accessed: 8 November 2023).<br>
+[14]AbhijEet Kumar (2023) Is it possible to integrate a Google ML kit with Unity?, Quora. Available at:  (Accessed: 8 November 2023).  <br>
+[15]Firebase Machine learning&nbsp; |&nbsp; firebase ML (no date) Google. Available at: https://firebase.google.com/docs/ml (Accessed: 8 November 2023). <br>
+[16]Firebase Machine learning&nbsp; |&nbsp; firebase ML (no date) Google. Available at: https://firebase.google.com/docs/flutter/setup?platform=ios (Accessed: 8 November 2023). <br>
+[17]Firebase Machine learning&nbsp; |&nbsp; firebase for unity (no date) Google. Available at: https://firebase.google.com/docs/unity/setup (Accessed: 8 November 2023). <br>
