@@ -291,7 +291,6 @@ AR Warriors features a variety of game modes, including team deathmatch, capture
 
  <h3>7.1 Development Related</h3>
 
- <li>https://jtiulm.ti.ft.ulm.ac.id/index.php/jtiulm/article/view/50/46</li>
  <li>https://www.theseus.fi/bitstream/handle/10024/337183/Korhola_Samuli.pdf?sequence=2&isAllowed=y</li>
 
 
