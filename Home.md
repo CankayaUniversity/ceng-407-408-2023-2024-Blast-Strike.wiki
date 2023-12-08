@@ -41,7 +41,7 @@ These are the minimum features, purchasing skins for the weapon model on the scr
 <br>
 
 
-- [CENG 407 Project Work Plan](https://1drv.ms/b/s!AvCansxUAsGAlHv98Yld9cxuoszW?e=gahjxg)
+- [CENG 407 Project Work Plan PDF](https://1drv.ms/b/s!AvCansxUAsGAlHv98Yld9cxuoszW?e=gahjxg)
 - [CENG 407 Project Work Plan Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/wiki/Project-WorkPlan)
 
 - [CENG 407 Project Report](link_to_project_report)
@@ -50,7 +50,7 @@ These are the minimum features, purchasing skins for the weapon model on the scr
 
 - [Literature Review (LR)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/wiki/Literature-Review)
 
-- [Software Requirement Specification (SRS)](link_to_SRS)
+- [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/wiki/Software-Requirement-Specification-(SRS))
 
 - [Project Web Page](link_to_project_webpage)
 
