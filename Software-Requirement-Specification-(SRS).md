@@ -10,19 +10,25 @@
 - Alperen Kaan Salt 201911052
 - Mehmet Emir Hocaoğlu 201911029
 
-## Contents
-1. [Introduction](#1-introduction)
-   1.1 [Purpose of This Document](#11-purpose-of-this-document)
-   1.2 [Scope of This Project](#12-scope-of-this-project)
-   1.3 [Glossary](#13-glossary)
-2. [Overall Description](#2-overall-description)
-   2.1 [Product Perspective](#21-product-perspective)
-   2.2 [User Characteristics](#22-user-characteristics)
-3. [Requirements Specification](#3-requirements-specification)
-   3.1 [External Interface Requirements](#31-external-interface-requirements)
-   3.2 [Functional Requirements](#32-functional-requirements)
-   3.3 [Non-functional Requirements](#33-non-functional-requirements)
-4. [Use Cases](#4-use-cases)
+# Contents
+
+## 1. Introduction
+   - 1.1 [Purpose of This Document](#11-purpose-of-this-document)
+   - 1.2 [Scope of This Project](#12-scope-of-this-project)
+   - 1.3 [Glossary](#13-glossary)
+
+## 2. Overall Description
+   - 2.1 [Product Perspective](#21-product-perspective)
+   - 2.2 [User Characteristics](#22-user-characteristics)
+
+## 3. Requirements Specification
+   - 3.1 [External Interface Requirements](#31-external-interface-requirements)
+   - 3.2 [Functional Requirements](#32-functional-requirements)
+   - 3.3 [Non-functional Requirements](#33-non-functional-requirements)
+
+## 4. Use Cases
+   - [Use Cases](#4-use-cases)
+
 
 ## 1. Introduction
 
