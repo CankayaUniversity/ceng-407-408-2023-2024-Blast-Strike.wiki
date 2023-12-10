@@ -327,3 +327,161 @@ The game server infrastructure should scale horizontally to handle increasing tr
 | Postcondition   | - The User can invite friends and start a game. - The User can set the game rules. - The User can make team selection. - The User can chat with other players. - The user can start the game. - The user can quit from the lobby. |
 | Exceptions      | 1.1- The User cannot connect to the system. 1.2- System displays an error message. |
 | Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-8, UC-20 |
+
+| Use case Number | UC-7 |
+|------------------|------|
+| Use case Name   | Adding a Friend |
+| Actor           | User, System, Database |
+| Description     | Users should be able to add new friends and see their status as Offline or Online. |
+| Precondition    | User should be logged in. |
+| Scenario        | 1. User clicks the "Add Friends" button. 2. System opens a new pop-up screen including a row for user ID. 3. User enters the ID of the user they want to add as a friend and clicks the "Add Friend" button. 4. System sends a notification to the other user with the entered ID. 5. Invited User clicks the "Yes" button for adding a friend request. 6. System sends Users' IDs to the database. 7. Database keeps records of the IDs. |
+| Postcondition   | User can invite friends from their friend list in the lobby. |
+| Exceptions      | 3.1- User enters an invalid ID. 3.2- System sends an error message. 5.1- Invited User clicks the "No" button. 5.2- System does not add those users as friends. |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-8 |
+
+
+| Use case Number | UC-8 |
+|------------------|------|
+| Use case Name   | Attending to a Lobby |
+| Actor           | User, System, Database |
+| Description     | Users should be able to join lobbies. |
+| Precondition    | User should be logged in. |
+| Scenario        | 1. The user clicks the "Join Lobby" button. 2. System shows a pop-up screen including a lobby ID row. 3. The user enters the lobby ID. 4. System sends the lobby ID to the database. 5. Database checks if there is a room with that ID. 6. Database returns true to the system. 7. System shows the lobby screen to the user. 8. The user is able to see other participants in the lobby. |
+| Postcondition   | - The User can play the game with other participants. - The User can make team selection. - The User can chat with other players. - The user can quit from the lobby. |
+| Exceptions      | 3.1- User enters an invalid ID. 3.2- System shows an error message. 5.1- Database returns false to the system. 5.2- System displays "Lobby does not exist" message. |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-9, UC-10 |
+
+| Use case Number | UC-9 |
+|------------------|------|
+| Use case Name   | Invite Friend |
+| Actor           | User |
+| Description     | The user invites friends by their unique user IDs or from the friend list. |
+| Precondition    | - The user needs to be logged in. - The user must have the invited user’s ID or have it as a friend user. |
+| Scenario        | 1. The user clicks the invite button on the lobby. 2. A pop-up shows up to select a friend or enter a user ID. 3. The user selects a user from the friend list or enters a user ID. 4. Lobby invite request shows up on the other user. |
+| Postcondition   | 2.1- The user to whom we sent the invite request should accept or reject the invite from the pop-up. |
+| Exceptions      | - The user may enter a wrong or false ID; in this case, the system will inform the user about the error. |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-6, UC-7 |
+
+| Use case Number | UC-10 |
+|------------------|-------|
+| Use case Name    | Starting Game |
+| Actor            | User, Database |
+| Description      | The user creates or joins a room to play the game. |
+| Precondition     | - The user needs to log in. \n- The user must be in a lobby. |
+| Scenario         | - The user clicks the ready button on the lobby if the host is not itself. \n- The user clicks the start button on the lobby if the host is itself. \n- System creates a game for current lobby players in the database. |
+| Postcondition    | The users are able to play the game. |
+| Exceptions       | 3.1- System cannot start a game at the server; in this case, the lobby will be informed about the error. |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-8, UC-9 |
+
+| Use case Number | UC-11 |
+|------------------|-------|
+| Use case Name    | Shooting |
+| Actor            | User, Database |
+| Description      | The user clicks the shoot button during a match. |
+| Precondition     | - The user needs to log in. \n- The user must be in a game. \n- The user must be alive. |
+| Scenario         | - The user clicks the shoot button. \n- System detects if there is a player at the shot area. \n  - If there is a body, the system detects the user from the current location and calculates the distance between the two users. \n  - Else, do nothing. \n- The system decides which user got hit. \n- The system updates the database information about the user who got hit. |
+| Postcondition    | - If the user got hit and falls below 0 health points, the system will count them as dead for a specific time period. \n- The user who got hit loses health points. |
+| Exceptions       | 3.1- System cannot detect a user. |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-10, UC-16, UC-17 |
+
+| Use case Number | UC-12 |
+|------------------|-------|
+| Use case Name    | Chatting in the lobby |
+| Actor            | User |
+| Description      | Chatting in the lobby allows users to communicate with each other and interact in the general chat before the game starts. |
+| Precondition     | - Users need to have logged into the application. \n- Users are required to have a game identity and join the game lobby. |
+| Scenario         | 1. The users enter the chat section within the lobby. \n2. The user greets others or initiates a conversation in the general chat room. \n3. Users can use private messaging to make tactical plans or share strategies with other users. |
+| Postcondition    | - When the game starts and the lobby process concludes, the chat history within the lobby is saved. \n- The user's communication and chat history become inaccessible once the game begins or the lobby is closed. |
+| Exceptions       | If a user loses connection, the system sends an error message. |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5 |
+
+| Use case Number | UC-13 |
+|------------------|------------|
+| Use case Name | Team selection in lobby |
+| Actor | User, Database |
+| Description | Team selection in the lobby refers to a feature that allows players to choose their teams before the game starts. This case enables users to select the team of their choice and balance the teams as they see fit. |
+| Precondition | Players need to have logged into the application. Users are required to have a game ID and join the game lobby. |
+| Scenario | 1. The user is directed to the team selection screen. 2. From the database, users review available teams and team information. 3. The user selects their team. 4. The game automatically balances the teams and updates information of the team on the database. 5. Before the game starts, users review the information related to their selected team. |
+| Postcondition | The teams chosen by users and the number of users are organized to ensure a balanced and fair gaming experience. Once the team selection is completed, the chosen team information of users is displayed on the team lobby. |
+| Exceptions | If a user makes an invalid selection on the team selection screen, the system sends an error message. If a user loses connection, the system sends an error message. |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-10 |
+
+| Use case Number | UC-14 |
+|------------------|------------|
+| Use case Name | Weapon Customization |
+| Actor | User, System |
+| Description | Weapon customization usage case refers to a feature that allows users to personalize their weapons. |
+| Precondition | The User must be logged into the application. The User is required to have a game ID. |
+| Scenario | 1. The user opens the in-game menu pop-up. 2. The user is directed to the weapon customization section from the in-game menu. 3. The user reviews the available weapon options and customization features. 4. The user selects the appearance of their weapon. 5. The user saves and applies the chosen customizations. 6. The system closes the pop-up. |
+| Postcondition | When weapon customization is completed, the changes made by players are saved. |
+| Exceptions | - If a user encounters a technical error during weapon customization, the system sends an error message. - If a user experiences a connection issue while saving the chosen customizations, the system sends an error message. |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-10, UC-18 |
+
+| Use case Number | UC-15 |
+|------------------|------------|
+| Use case Name | Quitting Game |
+| Actor | User, System |
+| Description | The user can quit from the current playing game. |
+| Precondition | The user must be logged in to the app. The user must be in the game. |
+| Scenario | 1. User clicks menu/settings button. 2. In the opening menu, the user clicks the quit game button. 3. The user quits the game. 4. The System directs the user to the main menu. |
+| Postcondition | - |
+| Exceptions | 1. User clicks the return button. 2. The System closes the menu, and the user returns to the game. |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-10, UC-18 |
+
+| Use case Number | UC-16 |
+|------------------|------------|
+| Use case Name | Reloading Ammo |
+| Actor | User, System, Database |
+| Description | The user can reload their ammo. |
+| Precondition | The user must be logged in to the app. The user must be in the game. |
+| Scenario | 1. User clicks reload ammo button. 2. The system sends a message to the database about refilling the user's ammo with the user ID. 3. The Database updates the record and sends a message to the system. 4. System updates the amount of ammo information for the user. 5. The user's ammo is reloaded. 6. If the user's ammo finishes, the system refills the user's ammo. |
+| Postcondition | The user's ammo is reloaded and at the maximum number. |
+| Exceptions | If the user's ammo is finished, the system automatically reloads the ammo (1.1). |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-10, UC-5 |
+
+| Use case Number | UC-17 |
+|------------------|------------|
+| Use case Name | Respawning |
+| Actor | User, System |
+| Description | The user can respawn after 10 seconds after death. |
+| Precondition | The user must be logged in to the app. The user must be in the game. The user must be dead. |
+| Scenario | 1. The System disables the reload and shoot buttons for 10 seconds. 2. The system shows a clock timer representing the remaining time for respawning. 3. The user waits for 10 seconds. 4. The System enables the buttons. 5. User continues to play with full health and full ammo. |
+| Postcondition | The user's scores are updated. |
+| Exceptions | If the user tries to use reload ammo or fire button while waiting for 10 seconds, the system returns "You cannot use buttons when you die" to the user (1.1). |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-10, UC-11 |
+
+| Use case Number | UC-18 |
+|------------------|------------|
+| Use case Name | Show Menu |
+| Actor | User, System |
+| Description | The user presses the "Show Menu" option during the game. |
+| Precondition | The user must be logged in. Users are required to have a game id and join the game lobby. |
+| Scenario | 1. The user presses the "Show Menu" button. 2. The system opens a pop-up page. 3. The user selects one of the following options: Settings, Resume, Quit. 4. The user presses the button of the selected option. 5. The system closes the pop-up screen. |
+| Postcondition | The page is loaded according to the user's selection. If the "Setting" button is pressed, the system opens a pop-up page including settings of the game. The user can only alter the settings like sound, brightness. Other settings can only be altered by the host of the game. If the "Resume" button is pressed, the user continues playing. If the "Quit" button is pressed, the user quits the game. |
+| Exceptions | - |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-10, UC-15 |
+
+| Use case Number | UC-19 |
+|------------------|------------|
+| Use case Name | Surrender |
+| Actor | User, System |
+| Description | One of the opposing teams may surrender if the majority of the team users vote for surrender. |
+| Precondition | The user must be logged in. Users are required to have a game id and join the game lobby. The user must be in the game. |
+| Scenario | 1. One of the users offers to surrender by clicking the "Surrender" button on the screen. 2. The system opens a pop-up page on each team member's screen. 3. Rest of the team members vote whether to surrender or not. 4. The system closes the pop-up page. |
+| Postcondition | If the majority of team members vote for "Surrender," the game ends, and the opposing team wins. If not, the game continues. |
+| Exceptions | If the votes for "Surrender" and "Not surrender" have a tie, then the team captain decides whether to surrender or not. |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-10 |
+
+
+| Use case Number | UC-20 |
+|------------------|------------|
+| Use case Name | Set Game Rules |
+| Actor | User |
+| Description | The host sets the rules of the game in the lobby before starting the game. |
+| Precondition | The user must be logged in as the host. The user should create a lobby. |
+| Scenario | 1. The system opens a pop-up including game rules after creating the lobby. 2. The user selects the rules of the game. 3. The system saves rules and closes the pop-up. |
+| Postcondition | The rules of the game are set. |
+| Exceptions | - |
+| Related Use Cases | UC-1, UC-2, UC-4, UC-5, UC-6 |
+
+
