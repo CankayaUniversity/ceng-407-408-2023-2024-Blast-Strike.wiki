@@ -266,14 +266,19 @@ The game server infrastructure should scale horizontally to handle increasing tr
 
 ## 4. Use Cases
 
+# System Diagram
 ![Diagram 1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/1.png)
 <br>
+# Enable Devices Use Case Diagram
 ![Diagram 2](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/2.png)
 <br>
+# Login Use Case Diagram
 ![Diagram 3](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/3.png)
 <br>
+# Lobby Use Case Diagram
 ![Diagram 4](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/4.png)
 <br>
+# In-game Use Case Diagram
 ![Diagram 5](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/5.png)
 <br>
 
