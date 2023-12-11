@@ -52,7 +52,7 @@ These are the minimum features, purchasing skins for the weapon model on the scr
 
 - [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/wiki/Software-Requirement-Specification-(SRS))
 
-- [Project Web Page](link_to_project_webpage)
+- [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/wiki/link_to_project_webpage)
 
 - [Software Design Description (SDD)](link_to_SDD)
 
