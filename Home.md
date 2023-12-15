@@ -36,6 +36,9 @@ These are the minimum features, purchasing skins for the weapon model on the scr
 
 <br>
 
+For more information, here is our web page: https://blaststrike.wordpress.com/2023/12/10/welcome-to-blast-strike-official-web-page/
+
+<br>
 <h2>Documents About This Project:</h2>
 
 <br>
