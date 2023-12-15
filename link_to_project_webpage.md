@@ -1,0 +1,1 @@
+Our web page link: https://blaststrike.wordpress.com/2023/12/10/welcome-to-blast-strike-official-web-page/
