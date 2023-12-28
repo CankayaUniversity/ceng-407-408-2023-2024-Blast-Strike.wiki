@@ -130,7 +130,7 @@ This section of the system design includes the system's architectural design, th
 ### 5.2.4.13 Set Game Rule 
 ![Sequence Diagram: Set Game Rule](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/Seqeunce_set%20game%20rules.jpg)
 
-### 5.2.4.14 Join Team 
+### 5.2.4.14 Select Team 
 ![Sequence Diagram: Join Team](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/Sequence%20join%20team.jpg)
 
 ## 5.2.5 User Interface Design
