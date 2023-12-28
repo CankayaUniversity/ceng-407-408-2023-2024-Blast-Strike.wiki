@@ -39,91 +39,95 @@ The motivation behind this project is to redefine the mobile gaming experience b
 
 This section of the system design includes the system's architectural design, the definition of the problem, the technologies used, user interface design. It also includes diagrams such as Class Diagram, Activity Diagram, Sequence Diagram, and Data Flow Diagram.
 
-## 5.2.3 Activity Diagrams
+## 5.2.1 Class Diagram
+![Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/Class%20diagram.jpg)
 
-### 5.2.3.1 Register
-![Activity Diagram: Register](<Image URL for Register>)
+## 5.2.2 Activity Diagrams
 
-### 5.2.3.2 Login 
-![Activity Diagram: Login](<Image URL for Login>)
+### 5.2.2.1 Register
+![Activity Diagram: Register](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/BlastStrikeRegisterActivityDiagram.drawio.png)
 
-### 5.2.3.3 Join Lobby 
-![Activity Diagram: Join Lobby](<Image URL for Join Lobby>)
+### 5.2.2.2 Login 
+![Activity Diagram: Login](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/BlastStrikeLoginActivityDiagram.drawio.png)
 
-### 5.2.3.4 Starting Game 
-![Activity Diagram: Starting Game](<Image URL for Starting Game>)
+### 5.2.2.3 Join Lobby 
+![Activity Diagram: Join Lobby](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/BLastStrikeJoinLobbyActivityDiagram.drawio.png)
 
-### 5.2.3.5 Set Game Rules 
-![Activity Diagram: Set Game Rules](<Image URL for Set Game Rules>)
+### 5.2.2.4 Starting Game 
+![Activity Diagram: Starting Game](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/activity%20start%20game.jpg)
 
-### 5.2.3.6 Segment Body 
-![Activity Diagram: Segment Body](<Image URL for Segment Body>)
+### 5.2.2.5 Select Team
+![Activity Diagram: Select Team](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/Activity%20join%20team.jpg)
 
-### 5.2.3.7 Segment Hit 
-![Activity Diagram: Segment Hit](<Image URL for Segment Hit>)
+### 5.2.2.6 Set Game Rules 
+![Activity Diagram: Set Game Rules](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/Activity_set%20game%20rules.jpg)
 
-### 5.2.3.8 Take Screenshoot
-![Activity Diagram: Take Screenshoot](<Image URL for Take Screenshoot>)
+### 5.2.2.7 Segment Body 
+![Activity Diagram: Segment Body](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/SegmentBody.png)
 
-### 5.2.3.9 Calculate Max Distance 
-![Activity Diagram: Calculate Max Distance](<Image URL for Calculate Max Distance>)
+### 5.2.2.8 Segment Hit 
+![Activity Diagram: Segment Hit](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/SegmentHitted.png)
 
-### 5.2.3.10 Get GPS Values 
-![Activity Diagram: Get GPS Values](<Image URL for Get GPS Values>)
+### 5.2.2.9 Take Screenshoot
+![Activity Diagram: Take Screenshoot](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/TakeScreenshot.png)
 
-### 5.2.3.11 Hit 
-![Activity Diagram: Hit](<Image URL for Hit>)
+### 5.2.2.10 Calculate Max Distance 
+![Activity Diagram: Calculate Max Distance](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/calculateMasxdist.png)
 
-### 5.2.3.12 Surrender 
-![Activity Diagram: Surrender](<Image URL for Surrender>)
+### 5.2.2.11 Get GPS Values 
+![Activity Diagram: Get GPS Values](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/getgpsval.png)
 
-### 5.2.3.13 Vote
-![Activity Diagram: Vote](<Image URL for Vote>)
+### 5.2.2.12 Hit 
+![Activity Diagram: Hit](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/hit%20activity%20diagram.png)
 
-## 5.2.4 Sequence Diagrams 
+### 5.2.2.13 Surrender 
+![Activity Diagram: Surrender](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/surrender%20activity%20diagram.png)
 
-### 5.2.4.1 Register 
+### 5.2.2.14 Vote
+![Activity Diagram: Vote](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/vote%20activity%20diagram.png)
+
+## 5.2.3 Sequence Diagrams 
+
+### 5.2.3.1 Register 
 ![Sequence Diagram: Register](<Image URL for Register>)
 
-### 5.2.4.2 Login 
+### 5.2.3.2 Login 
 ![Sequence Diagram: Login](<Image URL for Login>)
 
-### 5.2.4.3 Join Lobby 
+### 5.2.3.3 Join Lobby 
 ![Sequence Diagram: Join Lobby](<Image URL for Join Lobby>)
 
-### 5.2.4.4 Take Screenshot 
+### 5.2.3.4 Take Screenshot 
 ![Sequence Diagram: Take Screenshot](<Image URL for Take Screenshot>)
 
-### 5.2.4.5 SegmentHitted 
+### 5.2.3.5 SegmentHitted 
 ![Sequence Diagram: SegmentHitted](<Image URL for SegmentHitted>)
 
-### 5.2.4.6 Join Lobby 
+### 5.2.3.6 Join Lobby 
 ![Sequence Diagram: Join Lobby](<Image URL for Join Lobby>)
 
-### 5.2.4.7 GPS 
+### 5.2.3.7 GPS 
 ![Sequence Diagram: GPS](<Image URL for GPS>)
 
-### 5.2.4.8 Calculate Max Distance 
+### 5.2.3.8 Calculate Max Distance 
 ![Sequence Diagram: Calculate Max Distance](<Image URL for Calculate Max Distance>)
 
-### 5.2.4.9 Hit 
+### 5.2.3.9 Hit 
 ![Sequence Diagram: Hit](<Image URL for Hit>)
 
-### 5.2.4.10  Surrender 
+### 5.2.3.10  Surrender 
 ![Sequence Diagram: Surrender](<Image URL for Surrender>)
 
-### 5.2.4.11 Vote 
+### 5.2.3.11 Vote 
 ![Sequence Diagram: Vote](<Image URL for Vote>)
 
-### 5.2.4.12 Start Game
+### 5.2.3.12 Start Game
 ![Sequence Diagram: Start Game](<Image URL for Start Game>)
 
-### 5.2.4.13 Set Game Rule 
+### 5.2.3.13 Set Game Rule 
 ![Sequence Diagram: Set Game Rule](<Image URL for Set Game Rule>)
 
-### 5.2.4.14 Join Team 
+### 5.2.3.14 Join Team 
 ![Sequence Diagram: Join Team](<Image URL for Join Team>)
 
-
-# Conclusion 
-
+# Conclusion
