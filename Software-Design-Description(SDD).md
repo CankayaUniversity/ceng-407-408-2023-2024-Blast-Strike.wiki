@@ -42,62 +42,88 @@ This section of the system design includes the system's architectural design, th
 ## 5.2.3 Activity Diagrams
 
 ### 5.2.3.1 Register
-
-### 5.2.3.1 Register
+![Activity Diagram: Register](<Image URL for Register>)
 
 ### 5.2.3.2 Login 
+![Activity Diagram: Login](<Image URL for Login>)
 
 ### 5.2.3.3 Join Lobby 
+![Activity Diagram: Join Lobby](<Image URL for Join Lobby>)
 
 ### 5.2.3.4 Starting Game 
+![Activity Diagram: Starting Game](<Image URL for Starting Game>)
 
 ### 5.2.3.5 Set Game Rules 
+![Activity Diagram: Set Game Rules](<Image URL for Set Game Rules>)
 
 ### 5.2.3.6 Segment Body 
+![Activity Diagram: Segment Body](<Image URL for Segment Body>)
 
 ### 5.2.3.7 Segment Hit 
+![Activity Diagram: Segment Hit](<Image URL for Segment Hit>)
 
 ### 5.2.3.8 Take Screenshoot
+![Activity Diagram: Take Screenshoot](<Image URL for Take Screenshoot>)
 
 ### 5.2.3.9 Calculate Max Distance 
+![Activity Diagram: Calculate Max Distance](<Image URL for Calculate Max Distance>)
 
 ### 5.2.3.10 Get GPS Values 
+![Activity Diagram: Get GPS Values](<Image URL for Get GPS Values>)
 
 ### 5.2.3.11 Hit 
+![Activity Diagram: Hit](<Image URL for Hit>)
 
 ### 5.2.3.12 Surrender 
+![Activity Diagram: Surrender](<Image URL for Surrender>)
 
 ### 5.2.3.13 Vote
+![Activity Diagram: Vote](<Image URL for Vote>)
 
 ## 5.2.4 Sequence Diagrams 
 
 ### 5.2.4.1 Register 
+![Sequence Diagram: Register](<Image URL for Register>)
 
 ### 5.2.4.2 Login 
+![Sequence Diagram: Login](<Image URL for Login>)
 
 ### 5.2.4.3 Join Lobby 
+![Sequence Diagram: Join Lobby](<Image URL for Join Lobby>)
 
 ### 5.2.4.4 Take Screenshot 
+![Sequence Diagram: Take Screenshot](<Image URL for Take Screenshot>)
 
 ### 5.2.4.5 SegmentHitted 
+![Sequence Diagram: SegmentHitted](<Image URL for SegmentHitted>)
 
 ### 5.2.4.6 Join Lobby 
+![Sequence Diagram: Join Lobby](<Image URL for Join Lobby>)
 
 ### 5.2.4.7 GPS 
+![Sequence Diagram: GPS](<Image URL for GPS>)
 
-### 5.2.4.8 CalculateMaxDiastance 
+### 5.2.4.8 Calculate Max Distance 
+![Sequence Diagram: Calculate Max Distance](<Image URL for Calculate Max Distance>)
 
 ### 5.2.4.9 Hit 
+![Sequence Diagram: Hit](<Image URL for Hit>)
 
 ### 5.2.4.10  Surrender 
+![Sequence Diagram: Surrender](<Image URL for Surrender>)
 
 ### 5.2.4.11 Vote 
+![Sequence Diagram: Vote](<Image URL for Vote>)
 
 ### 5.2.4.12 Start Game
+![Sequence Diagram: Start Game](<Image URL for Start Game>)
 
 ### 5.2.4.13 Set Game Rule 
+![Sequence Diagram: Set Game Rule](<Image URL for Set Game Rule>)
 
 ### 5.2.4.14 Join Team 
+![Sequence Diagram: Join Team](<Image URL for Join Team>)
+
 
 # Conclusion 
 
