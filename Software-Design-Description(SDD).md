@@ -132,3 +132,20 @@ This section of the system design includes the system's architectural design, th
 
 ### 5.2.4.14 Join Team 
 ![Sequence Diagram: Join Team](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/Sequence%20join%20team.jpg)
+
+## 5.2.5 User Interface Design
+
+### 5.2.5.1 Register Page
+![UI: Register Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/Register.png)
+
+### 5.2.5.2 Login Page
+![UI: Login Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/login%20blaststrike.png)
+
+### 5.2.5.3 Create Lobby Page
+![UI: Create Lobby Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/Create%20Lobby.png)
+
+### 5.2.5.4 Join Lobby Page
+![UI: Join Lobby Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/Jo%C4%B1n%20Lobby.png)
+
+### 5.2.5.5 Lobby Page
+![UI: Lobby Page]()
