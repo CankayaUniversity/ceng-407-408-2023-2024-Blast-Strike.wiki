@@ -45,3 +45,59 @@ This section of the system design includes the system's architectural design, th
 
 ### 5.2.3.1 Register
 
+### 5.2.3.2 Login 
+
+### 5.2.3.3 Join Lobby 
+
+### 5.2.3.4 Starting Game 
+
+### 5.2.3.5 Set Game Rules 
+
+### 5.2.3.6 Segment Body 
+
+### 5.2.3.7 Segment Hit 
+
+### 5.2.3.8 Take Screenshoot
+
+### 5.2.3.9 Calculate Max Distance 
+
+### 5.2.3.10 Get GPS Values 
+
+### 5.2.3.11 Hit 
+
+### 5.2.3.12 Surrender 
+
+### 5.2.3.13 Vote
+
+## 5.2.4 Sequence Diagrams 
+
+### 5.2.4.1 Register 
+
+### 5.2.4.2 Login 
+
+### 5.2.4.3 Join Lobby 
+
+### 5.2.4.4 Take Screenshot 
+
+### 5.2.4.5 SegmentHitted 
+
+### 5.2.4.6 Join Lobby 
+
+### 5.2.4.7 GPS 
+
+### 5.2.4.8 CalculateMaxDiastance 
+
+### 5.2.4.9 Hit 
+
+### 5.2.4.10  Surrender 
+
+### 5.2.4.11 Vote 
+
+### 5.2.4.12 Start Game
+
+### 5.2.4.13 Set Game Rule 
+
+### 5.2.4.14 Join Team 
+
+# Conclusion 
+
