@@ -149,3 +149,9 @@ This section of the system design includes the system's architectural design, th
 
 ### 5.2.5.5 Lobby Page
 ![UI: Lobby Page]()
+
+### 5.2.5.6 Game
+![UI: Game]()
+
+### 5.2.5.7 Game Options
+![UI: Game Options]()
