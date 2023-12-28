@@ -104,7 +104,7 @@ This section of the system design includes the system's architectural design, th
 ![Sequence Diagram: Take Screenshot](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/Take%20Screenshot-SeqDiag.png)
 
 ### 5.2.4.5 SegmentHitted 
-![Sequence Diagram: SegmentHitted](<Image URL for SegmentHitted>)
+![Sequence Diagram: SegmentHitted](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/IsHit-SeqDiag.png)
 
 ### 5.2.4.6 Join Lobby 
 ![Sequence Diagram: Join Lobby](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/BlastStrikeJoinLobbySequenceDiagram.drawio%20(1).png)
@@ -115,7 +115,7 @@ This section of the system design includes the system's architectural design, th
 ### 5.2.4.8 Calculate Max Distance 
 ![Sequence Diagram: Calculate Max Distance](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/calculatemax_ss.png)
 
-### 5.2.4.9 Is Hitted
+### 5.2.4.9 Hit
 ![Sequence Diagram: Is Hitted](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/hit.drawio.png)
 
 ### 5.2.4.10  Surrender 
