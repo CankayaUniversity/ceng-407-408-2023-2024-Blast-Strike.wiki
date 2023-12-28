@@ -106,8 +106,8 @@ This section of the system design includes the system's architectural design, th
 ### 5.2.4.5 SegmentHitted 
 ![Sequence Diagram: SegmentHitted](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/IsHit-SeqDiag.png)
 
-### 5.2.4.6 Join Lobby 
-![Sequence Diagram: Join Lobby](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/BlastStrikeJoinLobbySequenceDiagram.drawio%20(1).png)
+### 5.2.4.6 Segment Body 
+![Sequence Diagram: Segment Body](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/BodySegment-SeqDiag.png)
 
 ### 5.2.4.7 Get GPS Values
 ![Sequence Diagram: Get GPS Values](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/gps_ss.png)
