@@ -155,3 +155,10 @@ This section of the system design includes the system's architectural design, th
 
 ### 5.2.5.7 Game Options
 ![UI: Game Options](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/Options.png)
+
+# 6 Conclusion
+This game project is developed with the goal of bringing the real-world experience and excitement of laser tag/paintball to the mobile gaming platform. At its core, the project aims to provide a laser tag/paintball experience and enhance interaction among players.
+The minimum feature set of the project includes real-time body segmentation using TensorFlow Lite for instant scene hit detection, player identification based on GPS location and phone orientation, the ability for players to shoot using Bluetooth controllers, and an AMQP-based message queue structure. These features will form the foundational dynamics of the game, integrating real-world interaction into the mobile gaming experience.
+The project can be expanded during development by adding more features. For example, additional features such as purchasing skins for the on-screen weapon model, using different weapon models, and introducing features to alter in-game dynamics could be considered. This could enhance the long-term appeal of the game and provide players with various options.
+Flutter, React Native, or Unity are considered as development platforms due to their support for tflite. This ensures that the game can be published on different mobile platforms.
+This project aims to deliver an innovative experience by combining both physical interaction and mobile gaming, offering players a unique and engaging experience.
