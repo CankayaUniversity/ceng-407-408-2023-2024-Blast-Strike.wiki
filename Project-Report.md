@@ -77,8 +77,8 @@
 
 ## 1. Introduction
 
-### 1.1 Purpose of This Document
-The primary purpose of this document is to provide a clear and detailed understanding of the scope, objectives, and technical specifications of BlastStrike. It serves as a foundational reference for the development team, stakeholders, and any external entities involved in the creation and enhancement of BlastStrike. The scope of this SRS encompasses the entire development lifecycle of BlastStrike, from conceptualization to deployment. It details the core functionalities, system architecture, user interactions, and technical requirements essential for the successful implementation of the gaming application.
+### 1.1 Purpose of This Report
+The primary goal of this project report is to provide a comprehensive overview of BlastStrike, covering its scope, objectives, and technical specifications. This document serves as a foundational reference for the development team, stakeholders, and external entities involved in the creation and enhancement of BlastStrike. It aims to offer a clear and detailed understanding of the project's vision and technical intricacies.
 
 ### 1.2 Scope of the Project
 Imagine an exhilarating real-world mobile game that combines the thrill of laser tag or paintball with cutting-edge technology. This multiplayer FPS (First Person Shooter) mobile game takes the gaming experience to a new level, integrating elements of augmented reality seamlessly into the real world.
