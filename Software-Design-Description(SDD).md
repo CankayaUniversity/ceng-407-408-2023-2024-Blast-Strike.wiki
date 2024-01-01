@@ -2,7 +2,7 @@
 
 ## 1.1 Purpose
 
-The purpose of this project is to develop an innovative real-world mobile multiplayer game that blends laser tag and paintball elements within a unique FPS experience. By leveraging cutting-edge technologies like TensorFlow Lite and Flutter, the aim is to create an immersive gaming environment that transcends traditional virtual setups. The focus on real-world scenarios and body segmentation for hit detection sets this game apart, promising an engaging and authentic player experience.
+The primary goal of this project report is to provide a comprehensive overview of BlastStrike, covering its scope, objectives, and technical specifications. This document serves as a foundational reference for the development team, stakeholders, and external entities involved in the creation and enhancement of BlastStrike. It aims to offer a clear and detailed understanding of the project's vision and technical intricacies.
 
 ## 1.2 Scope
 
