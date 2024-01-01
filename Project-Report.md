@@ -101,21 +101,39 @@ In essence, this game blends the real and virtual worlds, providing players with
 
 # 1.3 Glossary
 
-| TERM                 | DEFINITION                                                                                   |
-|----------------------|----------------------------------------------------------------------------------------------|
-| Mobile Game          | A mobile game, or smartphone game, is a video game that is typically played on a mobile phone.|
-| FPS(First-Person Shooter)| A type of video game in which the player views the action through the eyes of a character and has to attack enemies|
-| Android              | A type of operating system, designed for mobile devices, which controls the way the device works and runs apps|
-| iOS                  | iOS is a mobile operating system developed by Apple                                            |
-| GPS                  | A system by which signals are sent from satellites to a special device, used to show the position of a person or thing on the surface of the earth very accurately|
-| Geolocation         | The process or technique of finding the exact location of a person or device using the internet|
-| Flutter              | Flutter is an open-source UI software development kit created by Google. |
-| NodeJS              | Node.js is a cross-platform, open-source JavaScript runtime environment that can run on Windows, Linux, Unix, macOS, and more.|
-| Database            | An organized set of data that is stored in a computer and can be looked at and used in various ways|
-| SRS                 | A software requirements specification is a description of a software system to be developed.|
-| User Interface(UI)  | The way a computer gives information to a user or receives instructions from a user|
-| AMQP                | The Advanced Message Queuing Protocol is an open standard application layer protocol for message-oriented middleware.|
-| Tensorflow Lite     | TensorFlow Lite is a set of tools that enables on-device machine learning by helping developers run their models on mobile, embedded, and edge devices.|
+| TERM                        | DEFINITION                                                                                   |
+|-----------------------------|----------------------------------------------------------------------------------------------|
+| Mobile Game                 | A mobile game, or smartphone game, is a video game that is typically played on a mobile phone.|
+| FPS(First-Person Shooter)   | A type of video game in which the player views the action through the eyes of a character and has to attack enemies|
+| Android                     | A type of operating system, designed for mobile devices, which controls the way the device works and runs apps|
+| iOS                         | iOS is a mobile operating system developed by Apple                                            |
+| GPS                         | A system by which signals are sent from satellites to a special device, used to show the position of a person or thing on the surface of the earth very accurately|
+| Geolocation                | The process or technique of finding the exact location of a person or device using the internet|
+| Flutter                     | Flutter is an open-source UI software development kit created by Google. |
+| NodeJS                     | Node.js is a cross-platform, open-source JavaScript runtime environment that can run on Windows, Linux, Unix, macOS, and more.|
+| Database                   | An organized set of data that is stored in a computer and can be looked at and used in various ways|
+| SRS                        | A software requirements specification is a description of a software system to be developed.|
+| User Interface(UI)         | The way a computer gives information to a user or receives instructions from a user|
+| AMQP                       | The Advanced Message Queuing Protocol is an open standard application layer protocol for message-oriented middleware.|
+| Tensorflow Lite            | TensorFlow Lite is a set of tools that enables on-device machine learning by helping developers run their models on mobile, |
+| Activity Diagram           | A flowchart showing how one activity leads to another activity.|
+| Sequence Diagram           | Shows process interactions in the area of software engineering that are time-ordered.|
+| Class Diagram              | A graphical notation for building and visualizing object-oriented systems.|
+| Software Design Description | A description of software created to facilitate analysis, planning, implementation, and decision-making.|
+| User Interface Design       | The technique designers use to construct interfaces in software or technological devices, focused on appearances or style.|
+| Android                    | An open-source and free mobile operating system based on Linux, developed for use on mobile devices and mobile phones.|
+| iOS                        | Apple's mobile operating system originally developed for the iPhone but later used on the iPod touch and iPad.|
+| User                       | Someone that uses a product or service.|
+| Application                | Admin|
+| Database                   | A structured collection of information or data that is often saved electronically in a computer system.|
+| Segmentation               | The process of dividing a larger entity or dataset into smaller, more manageable parts, often used in networking or data analysis.|
+| Lobby                      | A virtual waiting area where users gather before engaging in the main activity, common in online games and chat applications.|
+| Screenshot                 | A captured image of the current display on a computer or mobile device, widely used for documentation and sharing visual information.|
+| Health Point (HP)          | Represents the vitality of a character or system in a game or application, indicating remaining life or well-being.|
+| Algorithm                  | A step-by-step set of rules designed to perform specific tasks or solve problems, foundational in various IT processes.|
+| Surrender                  | In online gaming or applications, is the voluntary act of ending a game or task before its natural conclusion.|
+| Pop-up                     | A sudden graphical user interface element that appears on top of current content, commonly used to display information or options.|
+| Host                       | A computer or device providing resources or services to connected devices, such as a server hosting a website or game session.|
 
 # 2. OVERALL DESCRIPTION
 
