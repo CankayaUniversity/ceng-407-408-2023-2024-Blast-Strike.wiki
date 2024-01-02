@@ -150,10 +150,10 @@ This section of the system design includes the system's architectural design, th
 ### 2.5.5 Lobby Page
 ![UI: Lobby Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/LobbyUI.png)
 
-### 2.5.6 Game
+### 2.5.6 In-Game Page
 ![UI: Game](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/InGameUI.png)
 
-### 2.5.7 Game Options
+### 2.5.7 Game Options Pop-Up Page
 ![UI: Game Options](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/src/Options.png)
 
 # 3 Conclusion
