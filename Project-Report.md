@@ -70,7 +70,6 @@
      - 5.5.5 [Lobby Page](#555-lobby-page)
      - 5.5.6 [Game](#556-game)
      - 5.5.7 [Game Options](#557-game-options)
-
 ## 6. Conclusion
 
 
