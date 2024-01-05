@@ -47,7 +47,7 @@ For more information, here is our web page: https://blaststrike.wordpress.com/20
 - [CENG 407 Project Work Plan PDF](https://1drv.ms/b/s!AvCansxUAsGAlHv98Yld9cxuoszW?e=gahjxg)
 - [CENG 407 Project Work Plan Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/wiki/Project-WorkPlan)
 
-- [CENG 407 Project Report](link_to_project_report)
+- [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/BlastStrike_ProjectReport_v2.pdf)
 
 - [CENG 407 Project Presentation](link_to_project_presentation)
 
