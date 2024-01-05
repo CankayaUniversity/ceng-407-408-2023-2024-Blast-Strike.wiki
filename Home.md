@@ -49,8 +49,6 @@ For more information, here is our web page: https://blaststrike.wordpress.com/20
 
 - [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/BlastStrike_ProjectReport_v2.pdf)
 
-- [CENG 407 Project Presentation](link_to_project_presentation)
-
 - [Literature Review (LR)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/wiki/Literature-Review)
 
 - [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/wiki/Software-Requirement-Specification-(SRS))
