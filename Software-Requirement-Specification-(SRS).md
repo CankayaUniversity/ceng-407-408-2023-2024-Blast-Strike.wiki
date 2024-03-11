@@ -38,7 +38,7 @@ The primary purpose of this document is to provide a clear and detailed understa
 ### 1.2 Scope of the Project
 Imagine an exhilarating real-world mobile game that combines the thrill of laser tag or paintball with cutting-edge technology. This multiplayer FPS (First Person Shooter) mobile game takes the gaming experience to a new level, integrating elements of augmented reality seamlessly into the real world.
 
-The game leverages FPS elements, creating a virtual environment without the need for 3D player models. Instead, real-time body segmentation in the scene allows for accurate hit detection. Tensorflow-lite, PyTorch, or Yolo will be utilized for segmentation, and the application structure fully supports Tensorflow-lite. The game can be developed using Flutter.
+The game leverages FPS elements, creating a virtual environment without the need for 3D player models. Instead, real-time body segmentation in the scene allows for accurate hit detection. Tensorflow-lite, PyTorch, or Yolo will be utilized for segmentation, and the application structure fully supports Tensorflow-lite. The game can be developed using React Native.
 
 Players will experience the immersive feel of the game with a 3D model gun integrated into the scene, complete with animations. Hit players will have their screen frames turn red, providing immediate visual feedback and enhancing the overall stimulation. A shooting effect on the screen, coupled with firing sounds, creates a realistic and engaging environment. Given the real ambient sounds, there's no need for additional sound production.
 
@@ -64,7 +64,8 @@ In essence, this game blends the real and virtual worlds, providing players with
 | iOS                  | iOS is a mobile operating system developed by Apple                                            |
 | GPS                  | A system by which signals are sent from satellites to a special device, used to show the position of a person or thing on the surface of the earth very accurately|
 | Geolocation         | The process or technique of finding the exact location of a person or device using the internet|
-| Flutter              | Flutter is an open-source UI software development kit created by Google. |
+| Flutter             | Flutter is an open-source UI software development kit created by Google. |
+| React Native        | React Native is an open-source framework developed by Facebook. |
 | NodeJS              | Node.js is a cross-platform, open-source JavaScript runtime environment that can run on Windows, Linux, Unix, macOS, and more.|
 | Database            | An organized set of data that is stored in a computer and can be looked at and used in various ways|
 | SRS                 | A software requirements specification is a description of a software system to be developed.|
