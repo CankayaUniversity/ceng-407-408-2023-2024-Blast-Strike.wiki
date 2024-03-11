@@ -2,7 +2,7 @@
 
 ## 1.1 Purpose
 
-The purpose of this project is to develop an innovative real-world mobile multiplayer game that blends laser tag and paintball elements within a unique FPS experience. By leveraging cutting-edge technologies like TensorFlow Lite and Flutter, the aim is to create an immersive gaming environment that transcends traditional virtual setups. The focus on real-world scenarios and body segmentation for hit detection sets this game apart, promising an engaging and authentic player experience.
+The purpose of this project is to develop an innovative real-world mobile multiplayer game that blends laser tag and paintball elements within a unique FPS experience. By leveraging cutting-edge technologies like TensorFlow Lite and React Native, the aim is to create an immersive gaming environment that transcends traditional virtual setups. The focus on real-world scenarios and body segmentation for hit detection sets this game apart, promising an engaging and authentic player experience.
 
 ## 1.2 Scope
 
