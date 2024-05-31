@@ -57,6 +57,8 @@ For more information, here is our web page: https://blaststrike.wordpress.com/20
 
 - [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/wiki/Software-Design-Description(SDD))
 
+- [Porject Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/BlastStrike_ProjectReport.pdf)
+
 <br>
 
 <h2> Team WorkPlan:</h2>
