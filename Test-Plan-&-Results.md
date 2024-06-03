@@ -16,25 +16,22 @@ Link of Test Plan & Results: https://github.com/CankayaUniversity/ceng-407-408-2
 # Contents
 
 ## 1. [Test Plan, Test Design Specifications and Test Cases](#1-test-plan-test-design-specifications-and-test-cases)
-### 1.1. [Introduction](#11-introduction)
+1.1. [Introduction](#11-introduction)
 - 1.1.1. [Version Control](#111-version-control)
 - 1.1.2. [Overview](#112-overview)
 - 1.1.3. [Scope](#113-scope)
 - 1.1.4. [Terminology](#114-terminology)
 
-### 1.2. Features to be Tested
-- 1.2.1. User Operations
-- 1.2.2. System Operations
+- ### [1.2. Features to be Tested](#12-features-to-be-tested)
+  - [1.2.1. User Operations](#121-user-operations)
+  - [1.2.2. System Operations](#122-system-operations)
+- [1.3. Features Not to be Tested](#13-features-not-to-be-tested)
+- [1.4. Item Pass/Fail Criteria](#14-item-passfail-criteria)
 
-### 1.3. Features Not to be Tested
-
-### 1.4. Item Pass/Fail Criteria
-
-### 1.5. References
-
-### 1.6. Test Design Specifications
-- 1.6.1. User Operations (UO)
-- 1.6.2. System Operations (SYSO)
+- ### [1.5. References](#15-references)
+- [1.6. Test Design Specifications](#16-test-design-specifications)
+  - [1.6.1. User Operations (UO)](#161-user-operations-uo)
+  - [1.6.2. System Operations (SYSO)](#162-system-operations-syso)
 
 ### 1.7. Test Cases
 
@@ -138,4 +135,70 @@ The test plan, test design specifications, and test cases are all included in th
 | SRS                | Software Requirements Specification                                       |
 | Body-Pix Model    | Deep learning model that accurately segment human bodies.                 |
 | GPS               | Satellite based navigation system                                          |
+
+## 1.2. Features to be Tested
+
+This section identifies and briefly describes all the significant features that will be examined. A Test Design Specification will be appended to the end of this document for each significant feature.
+
+### 1.2.1. User Operations
+
+User Operations include operations that are authorized for both members and admins. These operations are explained in detail in the next sections.
+
+### 1.2.2. System Operations
+
+Systems’ important features are tested. Including, body segmentation, determining hit part from the user, optimization of the model and GPS features etc.
+
+## 1.3. Features Not to be Tested
+
+We have tested our features in the Android operating system, but we cannot test for the iOS operating system. We tested our features in different modules individually, we plan to test the features combined until the project demo.
+
+## 1.4. Item Pass/Fail Criteria
+
+The features listed in section 6 must be successfully implemented in order for our applications to be successful. If any of these features fails to function properly, the test will be considered as a failure.
+
+## 1.5. References
+
+1. Blast_Strike_SRS_Updated(408), March 23, 2024
+2. Blast_Strike_SDD_Updated(408), March 23, 2024
+
+## 1.6. Test Design Specifications
+
+### 1.6.1. User Operations (UO)
+
+#### 1.6.1.1. Subfeatures to be Tested
+- **Register (UO.RG)**: Users can register to the applications with valid e-mail and password.
+
+#### 1.6.1.2. Login (UO.LG)
+- Users can log in to the applications with valid e-mail and password.
+
+#### 1.6.1.3. Direct to Homepage (UO.DTH)
+- Users can navigate to homepage of application.
+
+#### 1.6.1.4. Send Friend Request (UO.SFR)
+- Users can send and accept friend requests.
+
+#### 1.6.1.5. View Friend Request (UO.VFR)
+- Users can view friend requests that sent to him/her.
+
+#### 1.6.1.6. Open Friend List (UO.OFR)
+- Users can view their friend list.
+
+#### 1.6.1.7. Create Lobby (UO.CL)
+- Users can create lobby in the game.
+
+#### 1.6.1.8. Join Lobby (UO.JL)
+- Users can join the lobby in the game.
+
+### 1.6.2. System Operations (SYSO)
+
+#### 1.6.2.1. System Features to be Tested
+
+- 1.6.2.1.1 **Take Real-Time Frame from Camera (SYSO.RTF)**: Take real-time camera frame continuously for body segmentation.
+- 1.6.2.1.2 **Segment Player Body (SYSO.PB)**: Segment human body for understanding whether a player is hit or not.
+- 1.6.2.1.3 **Determine the Hit Part of the Player (SYSO.HPP)**: Determine the hit body part of the player, such as the head or body.
+- 1.6.2.1.4 **Optimization by Model Parameters (SYSO.OMP)**: Optimize the model by computation parameters.
+- 1.6.2.1.5 **Optimization by Body Part Parameters (SYSO.OBP)**: Optimize the model by relisting the body parts parameters.
+- 1.6.2.1.6 **Taking Latitude and Longitude Value from GPS (SYSO.LLV)**: Get users' latitude and longitude values from users’ mobile phone.
+- 1.6.2.1.7 **Taking Heading Information from Camera (SYSO.HIC)**: Take direction of the camera from the compass of the users’ mobile phone.
+- 1.6.2.1.8 **Calculating Distance Between Two Latitude and Longitude Values (SYSO.CD)**: The two latitude and longitude values are calculated in meters via haversine formula.
 
