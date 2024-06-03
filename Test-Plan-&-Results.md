@@ -202,3 +202,43 @@ The features listed in section 6 must be successfully implemented in order for o
 - 1.6.2.1.7 **Taking Heading Information from Camera (SYSO.HIC)**: Take direction of the camera from the compass of the users’ mobile phone.
 - 1.6.2.1.8 **Calculating Distance Between Two Latitude and Longitude Values (SYSO.CD)**: The two latitude and longitude values are calculated in meters via haversine formula.
 
+## 1.7. Test Cases
+
+| TC ID   | Priority | Scenario Description                          |
+|---------|----------|-----------------------------------------------|
+| UO.RG.01 | H        | Enter valid member e-mail and valid password  |
+| UO.RG.02 | H        | Enter valid member e-mail and invalid password|
+| UO.RG.03 | H        | Enter invalid member e-mail and valid password|
+| UO.RG.04 | H        | Enter invalid member e-mail and invalid password|
+| UO.RG.05 | H        | Enter valid member e-mail and blank password  |
+| UO.RG.06 | H        | Enter blank member e-mail and valid password  |
+| UO.RG.07 | H        | Enter valid membership admin e-mail and valid password |
+| UO.RG.08 | H        | Enter valid membership admin e-mail and invalid password |
+
+| TC ID   | Priority | Scenario Description                          |
+|---------|----------|-----------------------------------------------|
+| UO.LG.01 | H        | Enter valid member e-mail and valid password  |
+| UO.LG.02 | H        | Enter valid member e-mail and invalid password|
+| UO.LG.03 | H        | Enter invalid member e-mail and valid password|
+| UO.LG.04 | H        | Enter invalid member e-mail and invalid password|
+| UO.LG.05 | H        | Enter valid member e-mail and blank password  |
+| UO.LG.06 | H        | Enter blank member e-mail and valid password  |
+
+| TC ID    | Priority | Scenario Description                              |
+|----------|----------|---------------------------------------------------|
+| UO.DTH.01 | M        | Users see the Home Page after successful login.   |
+| UO.DTH.02 | M        | User cannot see the Home Page after successful login. |
+
+| TC ID    | Priority | Scenario Description                                    |
+|----------|----------|---------------------------------------------------------|
+| UO.SFR.01 | M        | User enters valid username and clicks send button.      |
+| UO.SFR.02 | M        | User enters valid username and clicks send button.      |
+| UO.SFR.03 | M        | User enters blank username and clicks send button.      |
+| UO.SFR.04 | M        | User enters valid username but does not click send button. |
+
+| TC ID    | Priority | Scenario Description                                      |
+|----------|----------|-----------------------------------------------------------|
+| UO.VFR.01 | M        | User clicks View Friend Request button and see the friend requests. |
+| UO.VFR.02 | M        | User clicks View Friend Request button and cannot see the friend requests. |
+| UO.VFR.03 | M        | User clicks accept button and add it to the friend list. |
+| UO.VFR.04 | M        | User clicks accept button but cannot add it to the friend list. |
