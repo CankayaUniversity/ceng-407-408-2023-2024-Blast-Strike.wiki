@@ -770,3 +770,138 @@ The tests include all the combinations of the parameters taking different values
 | **Setup**                | Database connection should be setup.                     |
 | **Procedure**            | [A01] User logs into the system. <br> [A02] System directs to the home page. <br> [A03] User sees “Join Lobby” button. <br> [A04] Click on the “Join Lobby” button. <br> [A05] User enters a valid lobby name. <br> [A06] User clicks a “Join Blue Team” button. <br> [V01] Observe that user joins the lobby created and is on the blue team. |
 | **Cleanup**              | Return back to main page                                 |
+
+### 2.37.SYSO.RTF.01
+
+| TC_ID           | SYSO.RTF.01                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Use the camera for game.         |
+| **Requirements**|                                  |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 10 Seconds              |
+| **Dependency**  | Login test case should pass.     |
+| **Setup**       | Database connection should be setup. |
+| **Procedure**   | [A01] Go to login page. <br> [A02] Enter valid information for login. <br> [A03] Enter the app with account. <br> [A04] Give permission to app for using camera. <br> [V01] Observe that the camera permission enabled and app open. |
+| **Cleanup**     | Link to main page.               |
+
+### 2.38.SYSO.RTF.02
+
+| TC_ID           | SYSO.RTF.02                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Use the camera for game.         |
+| **Requirements**|                                  |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 10 Seconds              |
+| **Dependency**  | Login test case should pass.     |
+| **Setup**       | Database connection should be setup. |
+| **Procedure**   | [A01] Go to login page. <br> [A02] Enter valid information for login. <br> [A03] Enter the app with account. <br> [A04] Don't give permission to app for using camera. <br> [V01] Observe that the app doesn’t open. |
+| **Cleanup**     | Logout from app.                 |
+
+### 2.39.SYSO.RTF.03
+
+| TC_ID           | SYSO.RTF.03                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Use the camera for game.         |
+| **Requirements**|                                  |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 5 Seconds              |
+| **Dependency**  | Start game test case should pass.|
+| **Setup**       | Game should be started.          |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Enter to game. <br> [A03] Click shoot button in the game. <br> [V01] Observe that the app takes camera frame with low latency for segmentation. |
+| **Cleanup**     | Frame will be used for segmentation. |
+
+### 2.40.SYSO.RTF.04
+
+| TC_ID           | SYSO.RTF.04                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Use the camera for game.         |
+| **Requirements**|                                  |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 5 Seconds               |
+| **Dependency**  | Start game test case should pass.|
+| **Setup**       | Game should be started.          |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Enter to game. <br> [A03] Click shoot button in the game. <br> [V01] Observe that the app doesn’t take camera frame. |
+| **Cleanup**     | Frame can’t be used for segmentation. |
+
+### 2.41.SYSO.SPB.01
+
+| TC_ID           | SYSO.SPB.01                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Segmenting Player Body for Using in the Game |
+| **Requirements**|                                  |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 1-10 Seconds            |
+| **Dependency**  | Shooting button click test case should pass.|
+| **Setup**       | Database connection should be setup. |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Enter to game. <br> [A03] Click shoot button in the game. <br> [V01] Observe that the app takes camera frame and segment player body. |
+| **Cleanup**     | Player can be hit opponent players. |
+
+### 2.42.SYSO.SPB.02
+
+| TC_ID           | SYSO.SPB.02                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Segmenting Player Body for Using in the Game |
+| **Requirements**|                                  |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 1-10 Seconds            |
+| **Dependency**  | Shooting button click test case should pass.|
+| **Setup**       | Database connection should be setup. |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Enter to game. <br> [A03] Click shoot button in the game. <br> [V01] Observe that the app takes camera frame but doesn’t segment player body correctly. |
+| **Cleanup**     | Player can’t hit opponent players. |
+
+### 2.43.SYSO.HPP.01
+
+| TC_ID           | SYSO.HPP.01                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Determine correctly hit part of opponent player |
+| **Requirements**|                                  |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 1-10 Seconds            |
+| **Dependency**  | Segment player body test case should pass.|
+| **Setup**       | Database connection should be setup. |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Enter to game. <br> [A03] Click shoot button in the game. <br> [A03] Segment body from the AI model. <br> [V01] Observe that the app determines hit part of person and deals the right damage. |
+| **Cleanup**     | Correct damage apply to the hit person. |
+
+### 2.44.SYSO.HPP.02
+
+| TC_ID           | SYSO.HPP.02                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Determine correctly hit part of opponent player |
+| **Requirements**|                                  |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 1-10 Seconds            |
+| **Dependency**  | Segment player body test case should pass.|
+| **Setup**       | Database connection should be setup. |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Enter to game. <br> [A03] Click shoot button in the game. <br> [A03] Segment body from the AI model. <br> [V01] Observe that the app doesn’t correctly determine hit part of person and doesn’t deal the right damage. |
+| **Cleanup**     | Incorrect damage apply to the hit person. |
+
+### 2.45.SYSO.OMP.01
+
+| TC_ID           | SYSO.OMP.01                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Observe the effect of output stride parameter to the speed of the model. |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 3-10 Seconds            |
+| **Dependency**  | Output stride parameter test cases should pass.|
+| **Setup**       | Bodypix model should be loaded.  |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Start the game. <br> [A03] Click shoot button. <br> [V01] Observe that the model is accelerated when the value of output stride is increased. |
+| **Cleanup**     | -                                |
+
+### 2.46.SYSO.OMP.02
+
+| TC_ID           | SYSO.OMP.02                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Observe the effect of multiplier parameter to the speed of the model. |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 3-10 Seconds            |
+| **Dependency**  | Output stride parameter test cases should pass.|
+| **Setup**       | Bodypix model should be loaded.  |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Start the game. <br> [A03] Click shoot button. <br> [V01] Observe that the model is accelerated when the value of multiplier is decreased. The ideal value is 0.5. |
+| **Cleanup**     | -                                |
+
+
+
+
+
+
+
