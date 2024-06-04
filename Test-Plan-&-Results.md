@@ -356,7 +356,156 @@ The tests include all the combinations of the parameters taking different values
 
 ### 2.3. UO.RG.03
 
+| TC_ID            | UO.RG.03                                                      |
+|------------------|---------------------------------------------------------------|
+| **Purpose**      | Enter invalid member e-mail and valid password                |
+| **Requirements** | 2.2.1                                                         |
+| **Priority**     | High                                                          |
+| **Estimated Time Needed** | 1-10 seconds                                          |
+| **Dependency**   | Register test cases should pass.                              |
+| **Setup**        | Database connection should be setup.                          |
+| **Procedure**    | [A01] Go to register page. <br> [A02] Enter invalid member e-mail. <br> [A03] Enter valid password. <br> [A04] Click on the “Register” button. <br> [V01] Observe that the register is unsuccessful and the invalid e-mail warning appears. |
+| **Cleanup**      | Page refreshes                                                |
 
 ### 2.4. UO.RG.04
+
+| TC_ID            | UO.RG.04                                                      |
+|------------------|---------------------------------------------------------------|
+| **Purpose**      | Enter invalid member e-mail and invalid password              |
+| **Requirements** | 2.2.1                                                         |
+| **Priority**     | High                                                          |
+| **Estimated Time Needed** | 1-10 seconds                                          |
+| **Dependency**   | Register test cases should pass.                              |
+| **Setup**        | Database connection should be setup.                          |
+| **Procedure**    | [A01] Go to register page. <br> [A02] Enter invalid member e-mail. <br> [A03] Enter invalid password. <br> [A04] Click on the “Register” button. <br> [V01] Observe that the register is unsuccessful and the invalid e-mail and invalid password warnings appear. |
+| **Cleanup**      | Page refreshes                                                |
+
+### 2.5. UO.RG.05
+
+| TC_ID            | UO.RG.05                                                      |
+|------------------|---------------------------------------------------------------|
+| **Purpose**      | Enter valid member e-mail and blank password                  |
+| **Requirements** | 2.2.1                                                         |
+| **Priority**     | High                                                          |
+| **Estimated Time Needed** | 1-10 seconds                                          |
+| **Dependency**   | Register test cases should pass.                              |
+| **Setup**        | Database connection should be setup.                          |
+| **Procedure**    | [A01] Go to register page. <br> [A02] Enter valid member e-mail. <br> [A03] Enter blank password. <br> [A04] Click on the “Register” button. <br> [V01] Observe that the register is unsuccessful and the password is required warning appears. |
+| **Cleanup**      | Page refreshes                                                |
+
+### 2.6. UO.RG.06
+
+| TC_ID            | UO.RG.06                                                      |
+|------------------|---------------------------------------------------------------|
+| **Purpose**      | Enter blank member e-mail and valid password                  |
+| **Requirements** | 2.2.1                                                         |
+| **Priority**     | High                                                          |
+| **Estimated Time Needed** | 1-10 seconds                                          |
+| **Dependency**   | Register test cases should pass.                              |
+| **Setup**        | Database connection should be setup.                          |
+| **Procedure**    | [A01] Go to register page. <br> [A02] Enter blank member e-mail. <br> [A03] Enter valid password. <br> [A04] Click on the “Register” button. <br> [V01] Observe that the register is unsuccessful and the e-mail is required warning appears. |
+| **Cleanup**      | Page refreshes                                                |
+
+
+### 2.7. UO.RG.07
+
+| TC_ID            | UO.RG.07                                                      |
+|------------------|---------------------------------------------------------------|
+| **Purpose**      | Enter valid membership admin e-mail and valid password        |
+| **Requirements** | 2.2.1                                                         |
+| **Priority**     | High                                                          |
+| **Estimated Time Needed** | 1-10 seconds                                          |
+| **Dependency**   | Register test cases should pass.                              |
+| **Setup**        | Database connection should be setup.                          |
+| **Procedure**    | [A01] Go to register page. <br> [A02] Enter valid membership admin e-mail. <br> [A03] Enter valid password. <br> [A04] Click on the “Register” button. <br> [V01] Observe that the register is successful and feed page appears. |
+| **Cleanup**      | Logout from app.                                              |
+
+### 2.8. UO.RG.08
+| TC_ID            | UO.RG.08                                                      |
+|------------------|---------------------------------------------------------------|
+| **Purpose**      | Enter valid membership admin e-mail and invalid password      |
+| **Requirements** | 2.2.1                                                         |
+| **Priority**     | High                                                          |
+| **Estimated Time Needed** | 1-10 seconds                                          |
+| **Dependency**   | Register test cases should pass.                              |
+| **Setup**        | Database connection should be setup.                          |
+| **Procedure**    | [A01] Go to register page. <br> [A02] Enter valid membership admin e-mail. <br> [A03] Enter invalid password. <br> [A04] Click on the “Register” button. <br> [V01] Observe that the register is unsuccessful and the invalid password warning appears. |
+| **Cleanup**      | Page refreshes                                                |
+
+
+### 2.9. UO.LG.01
+
+| TC_ID            | UO.LG.01                                                      |
+|------------------|---------------------------------------------------------------|
+| **Purpose**      | Enter valid e-mail and valid password                         |
+| **Requirements** | 2.2.2                                                         |
+| **Priority**     | High                                                          |
+| **Estimated Time Needed** | 2 Minutes                                              |
+| **Dependency**   | Register test cases should pass. A member should be created.  |
+| **Setup**        | Database connection should be setup.                          |
+| **Procedure**    | [A01] Go to login page. <br> [A02] Enter valid e-mail. <br> [A03] Enter valid password. <br> [A04] Click on the “Login” button. <br> [V01] Observe that the login is successful and the feed page appears. |
+| **Cleanup**      | Logout                                                        |
+
+### 2.10.UO.LG.02
+
+| TC_ID            | UO.LG.02                                                      |
+|------------------|---------------------------------------------------------------|
+| **Purpose**      | Enter valid e-mail and invalid password                       |
+| **Requirements** | 2.2.2                                                         |
+| **Priority**     | High                                                          |
+| **Estimated Time Needed** | 2 Minutes                                              |
+| **Dependency**   | Register test cases should pass. A member should be created.  |
+| **Setup**        | Database connection should be setup.                          |
+| **Procedure**    | [A01] Go to login page. <br> [A02] Enter valid e-mail. <br> [A03] Enter invalid password. <br> [A04] Click on the “Login” button. <br> [V01] Observe that the login is unsuccessful and the invalid password warning appears. |
+| **Cleanup**      | Page refreshes                                                |
+
+### 2.11.UO.LG.03
+
+| TC_ID            | UO.LG.03                                                      |
+|------------------|---------------------------------------------------------------|
+| **Purpose**      | Enter invalid e-mail and valid password                       |
+| **Priority**     | High                                                          |
+| **Estimated Time Needed** | 2 Minutes                                              |
+| **Dependency**   | Register test cases should pass. A member should be created.  |
+| **Setup**        | Database connection should be setup.                          |
+| **Procedure**    | [A01] Go to login page. <br> [A02] Enter invalid e-mail. <br> [A03] Enter valid password. <br> [A04] Click on the “Login” button. <br> [V01] Observe that the login is unsuccessful and the invalid e-mail warning appears. |
+| **Cleanup**      | Page refreshes                                                |
+
+### 2.12.UO.LG.04
+
+| TC_ID            | UO.LG.04                                                      |
+|------------------|---------------------------------------------------------------|
+| **Purpose**      | Enter invalid e-mail and valid password                       |
+| **Priority**     | High                                                          |
+| **Estimated Time Needed** | 2 Minutes                                              |
+| **Dependency**   | Register test cases should pass. A member should be created.  |
+| **Setup**        | Database connection should be setup.                          |
+| **Procedure**    | [A01] Go to login page. <br> [A02] Enter invalid e-mail. <br> [A03] Enter valid password. <br> [A04] Click on the “Login” button. <br> [V01] Observe that the login is unsuccessful and the invalid e-mail warning appears. |
+| **Cleanup**      | Page refreshes                                                |
+
+### 2.13.UO.LG.05
+
+| TC_ID            | UO.LG.05                                                      |
+|------------------|---------------------------------------------------------------|
+| **Purpose**      | Enter valid e-mail and blank password                         |
+| **Priority**     | High                                                          |
+| **Estimated Time Needed** | 2 Minutes                                              |
+| **Dependency**   | Register test cases should pass. A member should be created.  |
+| **Setup**        | Database connection should be setup.                          |
+| **Procedure**    | [A01] Go to login page. <br> [A02] Enter valid e-mail. <br> [A03] Enter blank password. <br> [A04] Click on the “Login” button. <br> [V01] Observe that the login is unsuccessful and the password is required warning appears. |
+| **Cleanup**      | Page refreshes                                                |
+
+### 2.14.UO.LG.06
+
+| TC_ID            | UO.LG.06                                                      |
+|------------------|---------------------------------------------------------------|
+| **Purpose**      | Enter blank e-mail and valid password                         |
+| **Priority**     | High                                                          |
+| **Estimated Time Needed** | 2 Minutes                                              |
+| **Dependency**   | Register test cases should pass. A member should be created.  |
+| **Setup**        | Database connection should be setup.                          |
+| **Procedure**    | [A01] Go to login page. <br> [A02] Enter blank e-mail. <br> [A03] Enter valid password. <br> [A04] Click on the “Login” button. <br> [V01] Observe that the login is unsuccessful and the email is required warning appears. |
+
+
 
 
