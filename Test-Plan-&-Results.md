@@ -899,9 +899,124 @@ The tests include all the combinations of the parameters taking different values
 | **Procedure**   | [A01] Enter to app. <br> [A02] Start the game. <br> [A03] Click shoot button. <br> [V01] Observe that the model is accelerated when the value of multiplier is decreased. The ideal value is 0.5. |
 | **Cleanup**     | -                                |
 
+### 2.47.SYSO.OMP.03
+
+| TC_ID           | SYSO.OMP.03                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Observe the effect of quantBytes parameter to the speed of the model. |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 3-10 Seconds            |
+| **Dependency**  | Output stride parameter test cases should pass.|
+| **Setup**       | Bodypix model should be loaded.  |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Start the game. <br> [A03] Click shoot button. <br> [V01] Observe that the model is accelerated when the value of quantBytes is decreased. |
+| **Cleanup**     | -                                |
 
 
+### 2.48.SYSO.OMP.04
 
+| TC_ID           | SYSO.OMP.04                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Observe the effect of segmentation threshold parameter to the speed of the model. |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 3-10 Seconds            |
+| **Dependency**  | Output stride parameter test cases should pass.|
+| **Setup**       | Bodypix model should be loaded.  |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Start the game. <br> [A03] Click shoot button. <br> [V01] Observe that the model is accelerated when the value of segmentation threshold is decreased. |
+| **Cleanup**     | -                                |
 
+### 2.49.SYSO.OMP.05
 
+| TC_ID           | SYSO.OMP.05                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Observe the effect of internal resolution parameter to the speed of the model. |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 3-10 Seconds            |
+| **Dependency**  | Output stride parameter test cases should pass.|
+| **Setup**       | Bodypix model should be loaded.  |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Start the game. <br> [A03] Click shoot button. <br> [V01] Observe that the model is accelerated when the value of internal resolution is decreased. |
+| **Cleanup**     | -                                |
+
+### 2.50.SYSO.OBP.01
+
+| TC_ID           | SYSO.OBP.01                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Observe the effect of combining and reducing the body parts existing in the head to the speed of the model. |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 3-10 Seconds            |
+| **Dependency**  | Output stride parameter test cases should pass.|
+| **Setup**       | Bodypix model should be loaded.  |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Start the game. <br> [A03] Click shoot button. <br> [V01] Observe that the model is accelerated when the body parts in the head are combined. |
+| **Cleanup**     | -                                |
+
+### 2.51.SYSO.OBP.02
+
+| TC_ID           | SYSO.OBP.02                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Observe the effect of combining and reducing the body parts existing in the arm to the speed of the model. |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 3-10 Seconds            |
+| **Dependency**  | Output stride parameter test cases should pass.|
+| **Setup**       | Bodypix model should be loaded.  |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Start the game. <br> [A03] Click shoot button. <br> [V01] Observe that the model is accelerated when the body parts in the arm are combined. |
+| **Cleanup**     | -                                |
+
+### 2.52.SYSO.OBP.03
+
+| TC_ID           | SYSO.OBP.03                      |
+|-----------------|----------------------------------|
+| **Purpose**     | Observe the effect of combining and reducing the body parts existing in the leg to the speed of the model. |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 3-10 Seconds            |
+| **Dependency**  | Output stride parameter test cases should pass.|
+| **Setup**       | Bodypix model should be loaded.  |
+| **Procedure**   | [A01] Enter to app. <br> [A02] Start the game. <br> [A03] Click shoot button. <br> [V01] Observe that the model is accelerated when the body parts in the leg are combined. |
+| **Cleanup**     | -                                |
+
+### 2.53.SYSO.LLV.01
+
+| TC_ID           | SYSO.LLV.01                      |
+|-----------------|----------------------------------|
+| **Purpose**     | User’s location permission not granted |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 10 seconds              |
+| **Dependency**  | Login test cases should pass.    |
+| **Setup**       | Database connection should be setup. |
+| **Procedure**   | [A01] Go to login page. <br> [A02] Do not give location permission to application. <br> [V01] Observe that a warning appears indicating that the user has not given permission. |
+| **Cleanup**     | The utilization of acquired GPS data in the game. |
+
+### 2.54.SYSO.LLV.02
+
+| TC_ID           | SYSO.LLV.02                      |
+|-----------------|----------------------------------|
+| **Purpose**     | User’s location permission granted and getting latitude and longitude values correctly |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 10 seconds              |
+| **Dependency**  | Login test cases should pass.    |
+| **Setup**       | Database connection should be setup. |
+| **Procedure**   | [A01] Go to login page. <br> [A02] Give location permission to application. <br> [A03] Taking latitude and longitude values correctly. <br> [V01] Observe that the message is sent indicating that the user’s information has been correctly obtained. |
+| **Cleanup**     | The utilization of acquired GPS data in the game. |
+
+### 2.55.SYSO.LLV.03
+
+| TC_ID           | SYSO.LLV.03                      |
+|-----------------|----------------------------------|
+| **Purpose**     | User’s location permission granted and getting latitude and longitude values incorrectly |
+| **Priority**    | High                             |
+| **Estimated Time Needed** | 10 seconds              |
+| **Dependency**  | Login test cases should pass.    |
+| **Setup**       | Database connection should be setup. |
+| **Procedure**   | [A01] Login test cases should pass. <br> [A02] Give location permission to application. <br> [A03] Taking latitude and longitude values incorrectly. <br> [V01] Observe that the warning message is sent indicating that the user’s information has been incorrectly obtained. |
+| **Cleanup**     | The utilization of acquired GPS data in the game. |
+
+### 2.56.SYSO.HIC.01
+
+| TC_ID           | SYSO.HIC.01                      |
+|-----------------|----------------------------------|
+| **Purpose**     | User’s location permission not granted |
+| **Priority**    | Medium                           |
+| **Estimated Time Needed** | 10 Seconds              |
+| **Dependency**  | Login test cases should pass.    |
+| **Setup**       | Database connection should be setup. |
+| **Procedure**   | [A01] Go to login page. <br> [A02] Do not give location permission to application. <br> [V01] Observe that a warning appears indicating that the user has not given permission. |
+| **Cleanup**     | The utilization of acquired GPS data in the game. |
 
