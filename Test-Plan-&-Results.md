@@ -340,8 +340,23 @@ The tests include all the combinations of the parameters taking different values
 | **Procedure**    | [A01] Go to register page. <br> [A02] Enter valid member e-mail. <br> [A03] Enter valid password. <br> [A04] Click on the “Register” button. <br> [V01] Observe that the register is successful and membership approval warning appears. |
 | **Cleanup**      | Logout from app.                                             |
 
+### 2.2. UO.RG.02
+
+| TC_ID            | UO.RG.02                                                      |
+|------------------|---------------------------------------------------------------|
+| **Purpose**      | Enter valid member e-mail and invalid password                |
+| **Requirements** | 2.2.1                                                         |
+| **Priority**     | High                                                          |
+| **Estimated Time Needed** | 1-10 seconds                                          |
+| **Dependency**   | Register test cases should pass.                              |
+| **Setup**        | Database connection should be setup.                          |
+| **Procedure**    | [A01] Go to register page. <br> [A02] Enter valid member e-mail. <br> [A03] Enter invalid password. <br> [A04] Click on the “Register” button. <br> [V01] Observe that the register is unsuccessful and the invalid password warning appears. |
+| **Cleanup**      | Page refreshes                                                |
 
 
+### 2.3. UO.RG.03
 
+
+### 2.4. UO.RG.04
 
 
