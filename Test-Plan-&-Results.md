@@ -330,8 +330,6 @@ The tests include all the combinations of the parameters taking different values
 
 ### 2.1 	UO.RG.01 
 
-| Field                | Details                                                      |
-|----------------------|--------------------------------------------------------------|
 | **TC_ID**            | UO.RG.01                                                     |
 | **Purpose**          | Enter valid member e-mail and valid password                 |
 | **Priority**         | High                                                         |
