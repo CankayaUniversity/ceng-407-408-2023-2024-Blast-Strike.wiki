@@ -507,5 +507,242 @@ The tests include all the combinations of the parameters taking different values
 | **Procedure**    | [A01] Go to login page. <br> [A02] Enter blank e-mail. <br> [A03] Enter valid password. <br> [A04] Click on the “Login” button. <br> [V01] Observe that the login is unsuccessful and the email is required warning appears. |
 
 
+### 2.15.UO.DTH.01
 
+| TC_ID                    | UO.DTH.01                                                |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User sees the Home Page after successful login.          |
+| **Priority**             | Medium                                                   |
+| **Estimated Time Needed**| 1-10 seconds                                                |
+| **Dependency**           | Login test cases should pass.                            |
+| **Setup**                | User account should exist.                               |
+| **Procedure**            | [A01] Go to login page. <br> [A02] Enter valid username. <br> [A03] Enter valid password. <br> [A04] Click on the “Login” button. <br> [V01] Verify that the Home Page is displayed. |
 
+### 2.16.UO.DTH.02
+
+| TC_ID                    | UO.DTH.02                                                |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User cannot see the Home Page after successful login.    |
+| **Priority**             | Medium                                                   |
+| **Estimated Time Needed**| 1-10 seconds                                                |
+| **Dependency**           | Login test cases should pass.                            |
+| **Setup**                | User account should exist.                               |
+| **Procedure**            | [A01] Go to login page. <br> [A02] Enter invalid username. <br> [A03] Enter invalid password. <br> [A04] Click on the “Login” button. <br> [V01] Verify that the Home Page is not displayed. 
+
+### 2.17.UO.SFR.01
+
+| TC_ID                    | UO.SFR.01                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User enters valid username and clicks send button.      |
+| **Priority**             | Medium                                                  |
+| **Estimated Time Needed**|1-10 seconds                                               |
+| **Dependency**           | User should be logged in.                               |
+| **Setup**                | User should be on the send friend request page.         |
+| **Procedure**            | [A01] Go to the send friend request page. <br> [A02] Enter a valid username. <br> [A03] Click on the “Send” button. <br> [V01] Verify that the friend request is sent successfully. |
+
+### 2.18.UO.SFR.02
+
+| TC_ID                    | UO.SFR.02                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User enters valid username and clicks send button.      |
+| **Priority**             | Medium                                                  |
+| **Estimated Time Needed**| 1-10 seconds                                              |
+| **Dependency**           | User should be logged in.                               |
+| **Setup**                | User should be on the send friend request page.         |
+| **Procedure**            | [A01] Go to the send friend request page. <br> [A02] Enter a valid username. <br> [A03] Click on the “Send” button. <br> [V01] Verify that the friend request is sent successfully. |
+
+### 2.19.UO.SFR.03
+
+| TC_ID                    | UO.SFR.03                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User enters blank username and clicks send button.      |
+| **Priority**             | Medium                                                  |
+| **Estimated Time Needed**| 1-10 seconds                                            |
+| **Dependency**           | User should be logged in.                               |
+| **Setup**                | User should be on the send friend request page.         |
+| **Procedure**            | [A01] Go to the send friend request page. <br> [A02] Leave the username field blank. <br> [A03] Click on the “Send” button. <br> [V01] Verify that an error message is displayed indicating the username is required. |
+
+### 2.20.UO.SFR.04
+
+| TC_ID                    | UO.SFR.04                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User enters valid username but does not click send button. |
+| **Priority**             | Medium                                                  |
+| **Estimated Time Needed**| 1-10 seconds                                                |
+| **Dependency**           | User should be logged in.                               |
+| **Setup**                | User should be on the send friend request page.         |
+| **Procedure**            | [A01] Go to the send friend request page. <br> [A02] Enter a valid username. <br> [A03] Do not click on the “Send” button. <br> [V01] Verify that the friend request is not sent. |
+
+### 2.21.UO.VFR.01
+
+| TC_ID                    | UO.VFR.01                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User clicks View Friend Request button and sees the friend requests. |
+| **Priority**             | Medium                                                  |
+| **Estimated Time Needed**| 1-10 seconds                                                |
+| **Dependency**           | Friend requests should be pending for the user.         |
+| **Setup**                | User should have pending friend requests.               |
+| **Procedure**            | [A01] Go to the friend requests page. <br> [A02] Click on the “View Friend Requests” button. <br> [V01] Verify that the friend requests are displayed. |
+
+### 2.22.UO.VFR.02
+
+| TC_ID                    | UO.VFR.02                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User clicks View Friend Request button and cannot see the friend requests. |
+| **Priority**             | Medium                                                  |
+| **Estimated Time Needed**| 1-10 seconds                                             |
+| **Dependency**           | Friend requests should be pending for the user.         |
+| **Setup**                | User should have pending friend requests.               |
+| **Procedure**            | [A01] Go to the friend requests page. <br> [A02] Click on the “View Friend Requests” button. <br> [V01] Verify that the friend requests are not displayed. |
+
+### 2.23.UO.VFR.03
+
+| TC_ID                    | UO.VFR.03                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User clicks accept button and adds it to the friend list. |
+| **Priority**             | Medium                                                  |
+| **Estimated Time Needed**| 1-10 seconds                                               |
+| **Dependency**           | Friend requests should be pending for the user.         |
+| **Setup**                | User should have pending friend requests.               |
+| **Procedure**            | [A01] Go to the friend requests page. <br> [A02] Click on the “View Friend Requests” button. <br> [A03] Click on the “Accept” button. <br> [V01] Verify that the friend request is accepted and the friend is added to the friend list. |
+
+### 2.24.UO.VFR.04
+
+| TC_ID                    | UO.VFR.04                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User clicks accept button but cannot add it to the friend list. |
+| **Priority**             | Medium                                                  |
+| **Estimated Time Needed**| 1-10 seconds                                               |
+| **Dependency**           | Friend requests should be pending for the user.         |
+| **Setup**                | User should have pending friend requests.               |
+| **Procedure**            | [A01] Go to the friend requests page. <br> [A02] Click on the “View Friend Requests” button. <br> [A03] Click on the “Accept” button. <br> [V01] Verify that the friend request is not accepted and the friend is not added to the friend list. |
+
+### 2.25.UO.OFL.01
+
+| TC_ID                    | UO.OFL.01                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User clicks Friend List button and sees their friends.  |
+| **Priority**             | Medium                                                  |
+| **Estimated Time Needed**| 1-10 seconds                                                |
+| **Dependency**           | User should have friends in their friend list.          |
+| **Setup**                | User should have friends in their friend list.          |
+| **Procedure**            | [A01] Go to the friends page. <br> [A02] Click on the “Friend List” button. <br> [V01] Verify that the friend list is displayed. |
+
+### 2.26.UO.OFL.02
+
+| TC_ID                    | UO.OFL.02                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User clicks Friend List button and cannot see their friends. |
+| **Priority**             | Medium                                                  |
+| **Estimated Time Needed**| 1-10 seconds                                               |
+| **Dependency**           | User should have friends in their friend list.          |
+| **Setup**                | User should have friends in their friend list.          |
+| **Procedure**            | [A01] Go to the friends page. <br> [A02] Click on the “Friend List” button. <br> [V01] Verify that the friend list is not displayed. 
+### 2.27.UO.CLO.01
+
+| TC_ID                    | UO.CLO.01                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User clicks create lobby button.                        |
+| **Priority**             | High                                                    |
+| **Estimated Time Needed**| 1-10 seconds                                            |
+| **Dependency**           | User should be logged in.                               |
+| **Setup**                | User should be on the lobby creation page.              |
+| **Procedure**            | [A01] Go to the lobby creation page. <br> [A02] Click on the “Create Lobby” button. <br> [V01] Verify that the create lobby pop-up appears. |
+
+### 2.28.UO.CLO.02
+
+| TC_ID                    | UO.CLO.02                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | Create lobby pop-up does not show up.                   |
+| **Priority**             | High                                                    |
+| **Estimated Time Needed**| 1-10 seconds                                            |
+| **Dependency**           | User should be logged in.                               |
+| **Setup**                | User should be on the lobby creation page.              |
+| **Procedure**            | [A01] Go to the lobby creation page. <br> [A02] Click on the “Create Lobby” button. <br> [V01] Verify that the create lobby pop-up does not appear. |
+
+### 2.29.UO.CLO.03
+
+| TC_ID                    | UO.CLO.03                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User enters lobby name.                                 |
+| **Priority**             | High                                                    |
+| **Estimated Time Needed**| 1-10 seconds                                            |
+| **Dependency**           | User should be on the create lobby pop-up.              |
+| **Setup**                | Create lobby pop-up should be displayed.                |
+| **Procedure**            | [A01] Ensure the create lobby pop-up is displayed. <br> [A02] Enter a lobby name. <br> [V01] Verify that the lobby name is entered successfully. |
+
+### 2.30.UO.CLO.04
+
+| TC_ID                    | UO.CLO.04                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User entered non-unique lobby name.                     |
+| **Priority**             | High                                                    |
+| **Estimated Time Needed**| 1-10 seconds                                            |
+| **Dependency**           | User should be on the create lobby pop-up.              |
+| **Setup**                | Create lobby pop-up should be displayed.                |
+| **Procedure**            | [A01] Ensure the create lobby pop-up is displayed. <br> [A02] Enter a non-unique lobby name. <br> [V01] Verify that an error message is displayed indicating the lobby name is not unique. |
+
+### 2.31.UO.CLO.05
+
+| TC_ID                    | UO.CLO.05                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User clicks join Red team.                              |
+| **Priority**             | High                                                    |
+| **Estimated Time Needed**| 1-10 seconds                                            |
+| **Dependency**           | User should be in a lobby.                              |
+| **Setup**                | Lobby should be created and user should be in the lobby.|
+| **Procedure**            | [A01] Ensure the user is in a lobby. <br> [A02] Click on the “Join Red Team” button. <br> [V01] Verify that the user joins the Red team successfully. |
+
+### 2.32.UO.CLO.06
+
+| TC_ID                    | UO.CLO.06                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User clicks join Blue team.                             |
+| **Priority**             | High                                                    |
+| **Estimated Time Needed**| 1-10 seconds                                            |
+| **Dependency**           | User should be in a lobby.                              |
+| **Setup**                | Lobby should be created and user should be in the lobby.|
+| **Procedure**            | [A01] Ensure the user is in a lobby. <br> [A02] Click on the “Join Blue Team” button. <br> [V01] Verify that the user joins the Blue team successfully. |
+### 2.33.UO.JLO.01
+
+| TC_ID                    | UO.JLO.01                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User clicks Join Lobby button.                          |
+| **Priority**             | High                                                    |
+| **Estimated Time Needed**| 1-10 seconds                                            |
+| **Dependency**           | User should be logged in.                               |
+| **Setup**                | User should be on the lobby join page.                  |
+| **Procedure**            | [A01] Go to the lobby join page. <br> [A02] Click on the “Join Lobby” button. <br> [V01] Verify that the join lobby pop-up appears. |
+
+### 2.34.UO.JLO.02
+
+| TC_ID                    | UO.JLO.02                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User enters valid lobby name.                           |
+| **Priority**             | High                                                    |
+| **Estimated Time Needed**| 1-10 seconds                                            |
+| **Dependency**           | User should be on the join lobby pop-up.                |
+| **Setup**                | Join lobby pop-up should be displayed.                  |
+| **Procedure**            | [A01] Ensure the join lobby pop-up is displayed. <br> [A02] Enter a valid lobby name. <br> [V01] Verify that the lobby name is entered successfully. |
+
+### 2.35.UO.JLO.03
+
+| TC_ID                    | UO.JLO.03                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User enters invalid lobby name.                         |
+| **Priority**             | High                                                    |
+| **Estimated Time Needed**| 1-10 seconds                                            |
+| **Dependency**           | User should be on the join lobby pop-up.                |
+| **Setup**                | Join lobby pop-up should be displayed.                  |
+| **Procedure**            | [A01] Ensure the join lobby pop-up is displayed. <br> [A02] Enter an invalid lobby name. <br> [V01] Verify that an error message is displayed indicating the lobby name is invalid. |
+
+### 2.36.UO.JLO.04
+
+| TC_ID                    | UO.JLO.04                                               |
+|--------------------------|---------------------------------------------------------|
+| **Purpose**              | User clicks join Red team.                              |
+| **Priority**             | High                                                    |
+| **Estimated Time Needed**| 1-10 seconds                                            |
+| **Dependency**           | User should be in a lobby.                              |
+| **Setup**                | Lobby should be created and user should be in the lobby.|
+| **Procedure**            | [A01] Ensure the user is in a lobby. <br> [A02] Click on the “Join Red Team” button. <br> [V01] Verify that the user joins the
