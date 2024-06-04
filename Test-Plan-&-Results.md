@@ -505,5 +505,209 @@ The tests include all the combinations of the parameters taking different values
 | **Dependency**   | Register test cases should pass. A member should be created.  |
 | **Setup**        | Database connection should be setup.                          |
 | **Procedure**    | [A01] Go to login page. <br> [A02] Enter blank e-mail. <br> [A03] Enter valid password. <br> [A04] Click on the “Login” button. <br> [V01] Observe that the login is unsuccessful and the email is required warning appears. |
+### 2.15.UO.DTH.01
 
+| TC_ID                    | UO.DTH.01                                                |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User sees the Home Page after successful login.          |
+| **Priority**             | Medium                                                   |
+| **Estimated Time Needed**| 2-10 seconds                                             |
+| **Dependency**           | User should be logged in                                  |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User logs into the system. <br> [A02] System directs user to the Home page. <br> [A03] User sees his/her name on the Home page. <br> [V01] Observe that user can use the buttons on the screen. |
+| **Cleanup**              | Logout                                                   |
+
+### 2.16.UO.DTH.02
+
+| TC_ID                    | UO.DTH.02                                                |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User cannot see the Home Page after successful login.    |
+| **Priority**             | Medium                                                   |
+| **Estimated Time Needed**| 2-10 seconds                                             |
+| **Dependency**           | User should be logged in                                  |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User logs into the system. <br> [A02] System does not direct the user to the Home Page. <br> [A03] User sees a blank page. <br> [V01] Observe that user cannot use the buttons on the screen. |
+| **Cleanup**              | Logout                                                   |
+
+### 2.17.UO.SFR.01
+
+| TC_ID                    | UO.SFR.01                                                |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User enters valid username and clicks send button.       |
+| **Priority**             | Medium                                                   |
+| **Estimated Time Needed**| 2-10 seconds                                             |
+| **Dependency**           | User should be logged in                                  |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User clicks send friend request button. <br> [A02] System opens pop up screen. <br> [A03] User enters valid username for sending friendship request. <br> [A04] User clicks Send button. <br> [V01] Observe that pop up screen closed after request is sent. |
+| **Cleanup**              | Return to the Home Page                                  |
+
+### 2.18.UO.SFR.02
+
+| TC_ID                    | UO.SFR.02                                                |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User enters invalid username and clicks send button.     |
+| **Priority**             | Medium                                                   |
+| **Estimated Time Needed**| 2-10 seconds                                             |
+| **Dependency**           | User should be logged in                                  |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User clicks send friend request button. <br> [A02] System opens pop up screen. <br> [A03] User enters invalid username for sending friendship request. <br> [A04] User clicks Send button. <br> [A05] System displays warning message. <br> [V01] Observe that system displays warning message. |
+| **Cleanup**              | Return to the Home Page                                  |
+
+### 2.19.UO.SFR.03
+
+| TC_ID                    | UO.SFR.03                                                |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User enters blank username and clicks send button.       |
+| **Priority**             | Medium                                                   |
+| **Estimated Time Needed**| 2-10 seconds                                             |
+| **Dependency**           | User should be logged in                                  |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User clicks send friend request button. <br> [A02] System opens pop up screen. <br> [A03] User enters blank username for sending friendship request. <br> [A04] User clicks Send button. <br> [A05] System displays warning message. <br> [V01] Observe that system displays warning message. |
+| **Cleanup**              | Return to the Home Page                                  |
+
+### 2.20.UO.VFR.01
+
+| TC_ID                    | UO.VFR.01                                                |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User clicks View Friend Request button and sees the friend requests. |
+| **Priority**             | Medium                                                   |
+| **Estimated Time Needed**| 2-10 seconds                                             |
+| **Dependency**           | User should be logged in                                  |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User clicks view friend request button. <br> [A02] System opens pop up screen. <br> [A03] User sees the friend requests. <br> [V01] Observe that system opens pop up screen. |
+| **Cleanup**              | Return to the Home Page                                  |
+
+### 2.21.UO.VFR.02
+
+| TC_ID                    | UO.VFR.02                                                |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User clicks View Friend Request button and cannot see the friend requests. |
+| **Priority**             | Medium                                                   |
+| **Estimated Time Needed**| 2-10 seconds                                             |
+| **Dependency**           | User should be logged in                                  |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User clicks view friend request button. <br> [A02] System opens pop up screen. <br> [A03] User cannot see the friend requests. <br> [V01] Observe that system opens pop up screen but it is empty. |
+| **Cleanup**              | Return to the Home Page                                  |
+
+### 2.22.UO.VFR.03
+
+| TC_ID                    | UO.VFR.03                                                |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User clicks accept button and adds it to the friend list.|
+| **Priority**             | Medium                                                   |
+| **Estimated Time Needed**| 2-10 seconds                                             |
+| **Dependency**           | User should be logged in                                  |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User clicks view friend request button. <br> [A02] System opens pop up screen. <br> [A03] User sees the friend requests. <br> [A04] User clicks accept button. <br> [A05] System displays successful message. <br> [A06] System closes pop up screen. <br> [V01] Observe that system displays successful message. |
+| **Cleanup**              | Return to the Home Page                                  |
+
+### 2.23.UO.VFR.04
+
+| TC_ID                    | UO.VFR.04                                                |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User clicks accept button but cannot add it to the friend list. |
+| **Priority**             | Medium                                                   |
+| **Estimated Time Needed**| 2-10 seconds                                             |
+| **Dependency**           | User should be logged in                                  |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User clicks view friend request button. <br> [A02] System opens pop up screen. <br> [A03] User sees the friend requests. <br> [A04] User clicks accept button. <br> [A05] System displays warning message. <br> [A06] System closes pop up screen. <br> [V01] Observe that system displays warning message. |
+| **Cleanup**              | Return to the Home Page                                  |
+
+### 2.24.UO.OFL.01
+
+| TC_ID                    | UO.OFL.01                                                |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User clicks Friend List button and sees their friends.   |
+| **Priority**             | Medium                                                   |
+| **Estimated Time Needed**| 2-10 seconds                                             |
+| **Dependency**           | User should be logged in                                  |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User clicks friend list button. <br> [A02] System opens pop up screen. <br> [A03] User sees his/her friends. <br> [V01] Observe that system opens pop up screen. |
+| **Cleanup**              | Return to the Home Page                                  |
+
+### 2.25.UO.OFL.02
+
+| TC_ID                    | UO.OFL.02                                                |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User clicks Friend List button and cannot see their friends. |
+| **Priority**             | Medium                                                   |
+| **Estimated Time Needed**| 2-10 seconds                                             |
+| **Dependency**           | User should be logged in                                  |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User clicks friend list button. <br> [A02] System opens pop up screen. <br> [A03] User cannot see his/her friends. <br> [V01] Observe that system displays friend list is empty. |
+| **Cleanup**              | Return to the Home Page                                 
+
+ |
+
+### 2.26.UO.CL.01
+
+| TC_ID                    | UO.CL.01                                                 |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User sees the create lobby pop-up.                       |
+| **Priority**             | High                                                     |
+| **Estimated Time Needed**| 0-3 seconds                                              |
+| **Dependency**           | User should be logged in. <br> User should not be in a current lobby. |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User logs into the system. <br> [A02] System directs to the home page. <br> [A03] User sees “Create Lobby” button. <br> [V01] Observe that the create lobby pop-up is shown. |
+| **Cleanup**              | Return back to main page                                 |
+
+### 2.27.UO.CL.02
+
+| TC_ID                    | UO.CL.02                                                 |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | “Create lobby” pop-up does not show up                   |
+| **Priority**             | High                                                     |
+| **Estimated Time Needed**| 0-3 seconds                                              |
+| **Dependency**           | User should be logged in. <br> User should not be in a current lobby. |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User logs into the system. <br> [A02] System directs to the home page. <br> [A03] User sees create lobby button. <br> [V01] Observe that the create lobby pop-up does not show up. |
+| **Cleanup**              | Return back to main page                                 |
+
+### 2.28.UO.CL.03
+
+| TC_ID                    | UO.CL.03                                                 |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User enters a string to identify new lobby name.         |
+| **Priority**             | High                                                     |
+| **Estimated Time Needed**| 0-3 seconds                                              |
+| **Dependency**           | User should be logged in. <br> User should not be in a current lobby. |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User logs into the system. <br> [A02] System directs to the home page. <br> [A03] User sees create lobby button. <br> [A04] Click on the “Create lobby” button. <br> [V01] Observe that the pop-up shows up and input field is ready. |
+| **Cleanup**              | Return back to main page                                 |
+
+### 2.29.UO.CL.04
+
+| TC_ID                    | UO.CL.04                                                 |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User enters a non-unique string to identify new lobby name. |
+| **Priority**             | High                                                     |
+| **Estimated Time Needed**| 0-3 seconds                                              |
+| **Dependency**           | User should be logged in. <br> User should not be in a current lobby. <br> A member should be created. |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User logs into the system. <br> [A02] System directs to the home page. <br> [A03] User sees create lobby button. <br> [A04] Click on the “Create lobby” button. <br> [A05] User enters a non-unique lobby name. <br> [V01] Observe that the error pop-up shows up. |
+| **Cleanup**              | Return back to main page                                 |
+
+### 2.30.UO.CL.05
+
+| TC_ID                    | UO.CL.05                                                 |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User enters a lobby name and clicks “Join Red Team”      |
+| **Priority**             | High                                                     |
+| **Estimated Time Needed**| 0-2 seconds                                              |
+| **Dependency**           | User should be logged in. <br> User should not be in a current lobby. |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User logs into the system. <br> [A02] System directs to the home page. <br> [A03] User sees create lobby button. <br> [A04] Click on the “Create lobby” button. <br> [A05] User enters a lobby name. <br> [A06] User clicks “Join Red Team” button. <br> [V01] Observe that lobby is created. <br> [V02] Observe that user joined red team. |
+| **Cleanup**              | Return back to main page                                 |
+
+### 2.31.UO.CL.06
+
+| TC_ID                    | UO.CL.06                                                 |
+|--------------------------|----------------------------------------------------------|
+| **Purpose**              | User enters a lobby name and clicks “Join Blue Team”     |
+| **Priority**             | High                                                     |
+| **Estimated Time Needed**| 0-2 seconds                                              |
+| **Dependency**           | User should be logged in. <br> User should not be in a current lobby. |
+| **Setup**                | Database connection should be setup.                     |
+| **Procedure**            | [A01] User logs into the system. <br> [A02] System directs to the home page. <br> [A03] User sees create lobby button. <br> [A04] Click on the “Create lobby” button. <br> [A05] User enters a lobby name. <br> [A06] User clicks “Join Blue Team” button. <br> [V01] Observe that lobby is created. <br> [V02] Observe that user joined blue team. |
+| **Cleanup**              | Return back to main page                                 |
 
