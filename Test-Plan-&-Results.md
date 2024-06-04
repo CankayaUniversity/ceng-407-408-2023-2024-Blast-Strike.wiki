@@ -326,10 +326,20 @@ The tests include all the combinations of the parameters taking different values
 | SYSO.CD.06 | M        | Users' location values are correct but calculating distance incorrectly. |
 
 
-## 1.8. Detailed Test Cases
+## 2.8. Detailed Test Cases
 
-###8.1 	UO.RG.01 
+### 2.1 	UO.RG.01 
 
+| Field                | Details                                                      |
+|----------------------|--------------------------------------------------------------|
+| **TC_ID**            | UO.RG.01                                                     |
+| **Purpose**          | Enter valid member e-mail and valid password                 |
+| **Priority**         | High                                                         |
+| **Estimated Time Needed** | 1-10 seconds                                               |
+| **Dependency**       | Register test cases should pass.                             |
+| **Setup**            | Database connection should be setup.                         |
+| **Procedure**        | [A01] Go to register page. <br> [A02] Enter valid member e-mail. <br> [A03] Enter valid password. <br> [A04] Click on the “Register” button. <br> [V01] Observe that the register is successful and membership approval warning appears. |
+| **Cleanup**          | Logout from app.                                             |
 
 
 
