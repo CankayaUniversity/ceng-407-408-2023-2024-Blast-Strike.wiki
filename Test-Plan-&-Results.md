@@ -242,3 +242,97 @@ The features listed in section 6 must be successfully implemented in order for o
 | UO.VFR.02 | M        | User clicks View Friend Request button and cannot see the friend requests. |
 | UO.VFR.03 | M        | User clicks accept button and add it to the friend list. |
 | UO.VFR.04 | M        | User clicks accept button but cannot add it to the friend list. |
+
+| TC ID     | Priority | Scenario Description                                          |
+|-----------|----------|---------------------------------------------------------------|
+| UO.OFL 0.1 | M        | User clicks Friend List button and sees their friends.        |
+| UO.OFL 0.2 | M        | User clicks Friend List button and cannot see their friends.  |
+
+| TC ID     | Priority | Scenario Description                            |
+|-----------|----------|-------------------------------------------------|
+| UO.CL0.1  | H        | User clicks create lobby button.                |
+| UO.CL0.2  | H        | Create lobby pop-up does not show up.           |
+| UO.CL0.3  | H        | User enters lobby name.                         |
+| UO.CL0.4  | H        | User entered non-unique lobby name.             |
+
+| TC ID    | Priority | Scenario Description         |
+|----------|----------|------------------------------|
+| UO.CL0.5 | H        | User clicks join Red team.   |
+| UO.CL0.6 | H        | User clicks join Blue team.  |
+
+| TC ID    | Priority | Scenario Description               |
+|----------|----------|------------------------------------|
+| UO.JL0.1 | H        | User clicks Join Lobby button.     |
+| UO.JL0.2 | H        | User enters valid lobby name.      |
+| UO.JL0.3 | H        | User enters invalid lobby name.    |
+| UO.JL0.4 | H        | User clicks join Red team.         |
+| UO.JL0.5 | H        | User clicks join Blue team.        |
+
+| TC ID       | Priority | Scenario Description                                                      |
+|-------------|----------|----------------------------------------------------------------------------|
+| SYSO.RTF.01 | H        | User gives permission for camera                                           |
+| SYSO.RTF.02 | H        | User does not give permission for camera                                   |
+| SYSO.RTF.03 | H        | User gives permission and correctly take camera frame in real time         |
+| SYSO.RTF.04 | H        | User gives permission and camera frame doesn’t take frame correctly in real time |
+
+| TC ID      | Priority | Scenario Description                                 |
+|------------|----------|------------------------------------------------------|
+| SYSO.SPB.01 | H        | Correctly segment opponent team body                 |
+| SYSO.SPB.02 | H        | Don’t segment correctly opponent team player body    |
+
+| TC ID      | Priority | Scenario Description                              |
+|------------|----------|---------------------------------------------------|
+| SYSO.HPP.01 | H        | Determine correctly hit part of opponent team player |
+| SYSO.HPP.02 | H        | Don't determine correctly hit part of opponent team player |
+
+| TC ID      | Priority | Scenario Description                                                |
+|------------|----------|---------------------------------------------------------------------|
+| SYSO.OMP.01 | H        | Observe the effect of output stride parameter on the speed of the model. |
+| SYSO.OMP.02 | H        | Observe the effect of multiplier parameter on the speed of the model. |
+| SYSO.OMP.03 | H        | Observe the effect of quantBytes parameter on the speed of the model. |
+| SYSO.OMP.04 | H        | Observe the effect of segmentation threshold parameter on the speed of the model. |
+| SYSO.OMP.05 | H        | Observe the effect of internal resolution parameter on the speed of the model. |
+
+* Output stride parameter can take values 8 or 16. Multiplier parameter can take the values 0.25, 0.50, or 0.75. QuantBytes parameter can take the values 4, 2 or 1. Segmentation threshold parameter can take the values between the range 0-1. Internal resolution parameter can take the values low, medium and high. 
+
+The tests include all the combinations of the parameters taking different values. Since there are too many parameters and possible values the parameters can take, only a summary is given in the table. 
+
+| TC ID      | Priority | Scenario Description                                                           |
+|------------|----------|--------------------------------------------------------------------------------|
+| SYSO.OBP.01 | H        | Combine and reduce the body parts existing in the head. Connect to appropriate body part in the list. |
+| SYSO.OMP.02 | H        | Combine and reduce the body parts existing in the arm. Connect to appropriate body part in the list. |
+| SYSO.OMP.03 | H        | Combine and reduce the body parts existing in the leg. Connect to appropriate body part in the list. |
+* The bodypix library includes a long list of body parts. Mainly, the body parts that are existing in the same limb are combined. 
+
+ | TC ID      | Priority | Scenario Description                                            |
+|------------|----------|-----------------------------------------------------------------|
+| SYSO.LLV.01 | H        | User's location permission not granted.                         |
+| SYSO.LLV.02 | H        | User's location permission granted and getting latitude and longitude values correctly. |
+| SYSO.LLV.03 | H        | User's location permission granted but getting latitude and longitude values incorrectly. |
+
+| TC ID      | Priority | Scenario Description                                            |
+|------------|----------|-----------------------------------------------------------------|
+| SYSO.HIC.01 | M        | User's location permission not granted.                         |
+| SYSO.HIC.02 | M        | User's location permission granted and getting heading values from compass correctly. |
+| SYSO.HIC.03 | M        | User's location permission granted but getting heading values from compass incorrectly. |
+
+| TC ID      | Priority | Scenario Description                                            |
+|------------|----------|-----------------------------------------------------------------|
+| SYSO.CD.01 | M        | Users' location permission not granted.                         |
+| SYSO.CD.02 | M        | Users' location permission granted and getting two latitude and longitude values correctly. |
+| SYSO.CD.03 | M        | Users' location permission granted and getting one latitude and longitude values correctly and the other latitude and longitude values incorrectly. |
+| SYSO.CD.04 | M        | Users' location permission granted and getting two latitude and longitude values incorrectly. |
+| SYSO.CD.05 | M        | Users' location values are correct and calculating distance correctly. |
+| SYSO.CD.06 | M        | Users' location values are correct but calculating distance incorrectly. |
+
+
+## 1.8. Detailed Test Cases
+
+###8.1 	UO.RG.01 
+
+
+
+
+
+
+
