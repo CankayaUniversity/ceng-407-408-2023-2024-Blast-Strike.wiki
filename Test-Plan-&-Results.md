@@ -326,7 +326,7 @@ The tests include all the combinations of the parameters taking different values
 | SYSO.CD.06 | M        | Users' location values are correct but calculating distance incorrectly. |
 
 
-## 2.8. Detailed Test Cases
+## 2.Detailed Test Cases
 
 ### 2.1 	UO.RG.01 
 
@@ -1020,3 +1020,126 @@ The tests include all the combinations of the parameters taking different values
 | **Procedure**   | [A01] Go to login page. <br> [A02] Do not give location permission to application. <br> [V01] Observe that a warning appears indicating that the user has not given permission. |
 | **Cleanup**     | The utilization of acquired GPS data in the game. |
 
+### 2.57. SYSO.HIC.02
+
+| TC_ID           | SYSO.HIC.02                       |
+|-----------------|-----------------------------------|
+| **Purpose**     | User’s location permission granted and getting heading values from compass correctly |
+| **Priority**    | Medium                            |
+| **Estimated Time Needed** | 10 Seconds               |
+| **Dependency**  | Login test cases should pass.     |
+| **Setup**       | Database connection should be setup. |
+| **Procedure**   | [A01] Go to login page. <br> [A02] Give location permission to application. <br> [A03] Take heading values correctly from compass of the mobile phone. <br> [V01] Observe that the message is sent indicating that the user’s heading information has been correctly obtained. |
+| **Cleanup**     | The utilization of acquired heading data in the game. |
+
+### 2.58. SYSO.HIC.03
+
+| TC_ID           | SYSO.HIC.03                       |
+|-----------------|-----------------------------------|
+| **Purpose**     | User’s location permission granted and getting heading values from compass incorrectly |
+| **Priority**    | Medium                            |
+| **Estimated Time Needed** | 10 Seconds               |
+| **Dependency**  | Login test cases should pass.     |
+| **Setup**       | Database connection should be setup. |
+| **Procedure**   | [A01] Go to login page. <br> [A02] Give location permission to application. <br> [A03] Take heading values incorrectly from compass of the mobile phone. <br> [V01] Observe that the warning message is sent indicating that the user’s heading information has been incorrectly obtained. |
+| **Cleanup**     | The utilization of acquired heading data in the game. |
+
+### 2.59. SYSO.CD.01
+
+| TC_ID           | SYSO.CD.01                       |
+|-----------------|----------------------------------|
+| **Purpose**     | User’s location permission not granted |
+| **Priority**    | Medium                           |
+| **Estimated Time Needed** | 10 Seconds              |
+| **Dependency**  | Login test cases should pass.    |
+| **Setup**       | Database connection should be setup. |
+| **Procedure**   | [A01] Go to login page. <br> [A02] Do not give location permission to application. <br> [V01] Observe that a warning appears indicating that the user has not given permission. |
+| **Cleanup**     | The utilization of acquired GPS data in the game. |
+
+### 2.60. SYSO.CD.02
+| TC_ID           | SYSO.CD.02                                           |
+|-----------------|------------------------------------------------------|
+| **Purpose**     | User’s location permission granted and getting two latitude and longitude values correctly |
+| **Priority**    | Medium                                               |
+| **Estimated Time Needed** | 10 Seconds                                  |
+| **Dependency**  | Login test cases should pass.                        |
+| **Setup**       | Database connection should be setup.                 |
+| **Procedure**   | [A01] Go to login page. <br> [A02] Give location permission to application. <br> [A03] Take two latitude and longitude values correctly. <br> [V01] Observe that the message is sent indicating that the users’ information has been correctly obtained. |
+| **Cleanup**     | The utilization of acquired GPS data in the game.    |
+
+### 2.61. SYSO.CD.03
+| TC_ID           | SYSO.CD.03                                           |
+|-----------------|------------------------------------------------------|
+| **Purpose**     | User’s location permission granted and getting one latitude and longitude values correctly and the other latitude and longitude values incorrectly |
+| **Priority**    | Medium                                               |
+| **Estimated Time Needed** | 10 Seconds                                  |
+| **Dependency**  | Login test cases should pass.                        |
+| **Setup**       | Database connection should be setup.                 |
+| **Procedure**   | [A01] Go to login page. <br> [A02] Give location permission to application. <br> [A03] Take one latitude and longitude value correctly and the other one incorrectly. <br> [V01] Observe that the warning message is sent indicating that the one user’s information has been incorrectly obtained. |
+| **Cleanup**     | The utilization of acquired GPS data in the game.    |
+
+### 2.62. SYSO.CD.04
+| TC_ID           | SYSO.CD.04                                           |
+|-----------------|------------------------------------------------------|
+| **Purpose**     | User’s location permission granted and getting two latitude and longitude values incorrectly |
+| **Priority**    | Medium                                               |
+| **Estimated Time Needed** | 10 Seconds                                  |
+| **Dependency**  | Login test cases should pass.                        |
+| **Setup**       | Database connection should be setup.                 |
+| **Procedure**   | [A01] Go to login page. <br> [A02] Give location permission to application. <br> [A03] Take two latitude and longitude values incorrectly. <br> [V01] Observe that the message is sent indicating that the users’ information has been incorrectly obtained. |
+| **Cleanup**     | The utilization of acquired GPS data in the game.    |
+
+### 2.63. SYSO.CD.05
+| TC_ID           | SYSO.CD.05                                           |
+|-----------------|------------------------------------------------------|
+| **Purpose**     | Users’ location values are correct and calculating distance correctly |
+| **Priority**    | Medium                                               |
+| **Estimated Time Needed** | 10 Seconds                                  |
+| **Dependency**  | Login test cases should pass.                        |
+| **Setup**       | Database connection should be setup.                 |
+| **Procedure**   | [A01] Go to login page. <br> [A02] Give location permission to application. <br> [A03] Take heading values incorrectly from compass of the mobile phone. <br> [A04] Calculate distance with haversine formula. <br> [A05] Compare the calculated distance with the actual distance to verify its accuracy. <br> [V01] Observe that the message is sent indicating that the distance information has been correctly obtained. |
+| **Cleanup**     | The utilization of acquired distance information in the game. |
+
+### 2.64. SYSO.CD.06
+| TC_ID           | SYSO.CD.06                                           |
+|-----------------|------------------------------------------------------|
+| **Purpose**     | Users’ location values are correct and calculating distance incorrectly |
+| **Priority**    | Medium                                               |
+| **Estimated Time Needed** | 10 Seconds                                  |
+| **Dependency**  | Login test cases should pass.                        |
+| **Setup**       | Database connection should be setup.                 |
+| **Procedure**   | [A01] Go to login page. <br> [A02] Give location permission to application. <br> [A03] Take heading values incorrectly from compass of the mobile phone. <br> [A04] Calculate distance with haversine formula. <br> [A05] Compare the calculated distance with the actual distance to verify its accuracy. <br> [V01] Observe that the warning message is sent indicating that the distance information has been incorrectly obtained. |
+| **Cleanup**     | The utilization of acquired distance information in the game. |
+
+## 3. Test Results
+
+### 3.1. User Operation Results
+
+| TC_ID      | Priority | Date Run   | Result | Explanation                                |
+|------------|----------|------------|--------|--------------------------------------------|
+| UO.SFR.01  | Medium   | 13.03.2024 | Pass   | pop up screen closed after request sent.    |
+| UO.SFR.02  | Medium   | 13.03.2024 | Pass   | System displays warning message.            |
+| UO.VFR.01  | Medium   | 13.03.2024 | Pass   | System opens pop up screen.                 |
+| UO.VFR.02  | Medium   | 13.03.2024 | Pass   | System opens pop up screen but it is empty. |
+| UO.CLO.01  | High     | 13.03.2024 | Pass   | Create Lobby operation was successful.      |
+| UO.JL.01   | High     | 04.04.2024 | Pass   | Join Lobby operation was successful.        |
+| UO.JL.02   | High     | 04.04.2024 | Pass   | Join Lobby operation was successful.        |
+| UO.RG.01   | High     | 24.05.2024 | Pass   | Register operation was successful.          |
+| UO.RG.02   | High     | 24.05.2024 | Pass   | Observed a warning message.                 |
+| UO.RG.03   | High     | 24.05.2024 | Pass   | Observed a warning message.                 |
+| UO.LG.01   | High     | 24.05.2024 | Pass   | Login operation was successful.             |
+| UO.LG.02   | High     | 24.05.2024 | Pass   | Observed a warning message.                 |
+| UO.LG.03   | High     | 24.05.2024 | Pass   | Observed a warning message.                 |
+
+### 3.2. System Operation Results
+
+| TC_ID       | Priority | Date Run   | Result       | Explanation                                                                 |
+|-------------|----------|------------|--------------|-----------------------------------------------------------------------------|
+| SYSO.RTF.01 | High     | 14.02.2024 | Pass         | Observed that the camera is working properly.                               |
+| SYSO.RTF.02 | High     | 14.02.2024 | Pass         | Observed that the camera was not working and app closed.                    |
+| SYSO.RTF.03 | High     | 14.02.2024 | Pass         | Observed that the camera is working properly and the real-time frame received from the camera. |
+| SYSO.PB.01  | High     | 27.02.2024 | Mostly Pass  | Observed that model correctly segments body, rarely segmentation does not segment correctly. |
+| SYSO.HPP.01 | High     | 18.03.2024 | Mostly Pass  | Observed that model correctly determines hit part of the human body. In rare cases, the model may be misidentified. |
+| SYSO.LLV.02 | High     | 18.02.2024 | Pass         | Observed a message appears that the user’s latitude and longitude values have been correctly obtained. |
+| SYSO.HIC.02 | Medium   | 25.02.2024 | Pass         | Observed a message appears that the user’s heading values have been correctly obtained. |
+| SYSO.CD.02  | Medium   | 25.02.2024 | Pass         | Observed a message appears that the users’ information has been correctly obtained. |
