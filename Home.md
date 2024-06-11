@@ -61,7 +61,9 @@ For more information, here is our web page: https://blaststrike.wordpress.com/20
 
 - [Test Plan & Results](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/wiki/Test-Plan-&-Results)
 
-- [Video Link](https://www.youtube.com/watch?v=KgS5SOm5cns)
+- [Project Trailer Video](https://www.youtube.com/watch?v=KgS5SOm5cns)
+
+- [Project Video](https://www.youtube.com/watch?v=Ot21R1ilLVo)
 
 - [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/Blast%20Strike%20Poster.pdf)
 
