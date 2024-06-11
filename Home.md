@@ -67,6 +67,8 @@ For more information, here is our web page: https://blaststrike.wordpress.com/20
 
 - [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/Blast%20Strike%20Poster.pdf)
 
+- [CENG 408 Presentation](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/blob/main/BlastStrikePresentation-408.pptx)
+
 <br>
 
 <h2> Team WorkPlan:</h2>
